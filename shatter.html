@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Shatter Glass - Newton's Calm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="toy-shatter" class="toy-container">
+        <div class="match-ui">
+            <div class="text-slate-400 tracking-widest uppercase text-sm mb-2">Tap to Break</div>
+        </div>
+        <canvas id="shatterCanvas" class="full-canvas"></canvas>
+    </div>
+
+    <nav id="nav-bar">
+        <a href="index.html" class="nav-btn">Pendulum</a>
+        <a href="bubbles.html" class="nav-btn">Bubbles</a>
+        <a href="typewriter.html" class="nav-btn">Typewriter</a>
+        <a href="shatter.html" class="nav-btn active">Shatter</a>
+        <a href="water.html" class="nav-btn">Pond</a>
+        <a href="garden.html" class="nav-btn">Garden</a>
+        <a href="slime.html" class="nav-btn">Slime</a>
+    </nav>
+
+    <script src="js/core/audio.js"></script>
+    <script src="js/core/engine.js"></script>
+    <script src="js/toys/shatter.js"></script>
+    <script>
+        const toy = new ShatterToy();
+        const engine = new GameEngine(toy);
+        engine.start();
+    </script>
+</body>
+</html>

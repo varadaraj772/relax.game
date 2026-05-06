@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500&display=swap');
+
+:root {
+    --bg-dark: #0f172a;
+    --bg-gradient: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --accent-teal: #2dd4bf;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--bg-gradient);
+    font-family: 'Quicksand', sans-serif;
+    touch-action: none; /* Prevent scrolling on touch */
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#ui-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1s ease-in-out;
+    z-index: 100;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2rem 3rem;
+    text-align: center;
+    color: var(--text-primary);
+    pointer-events: auto;
+    cursor: pointer;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.glass-panel:hover {
+    transform: scale(1.02);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* --- Container Management --- */
+.toy-container {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 80px; /* Space for nav */
+}
+
+/* Navigation - Updated for Wrapping */
+#nav-bar {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    z-index: 200;
+    background: rgba(15, 23, 42, 0.8);
+    padding: 10px 15px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: opacity 0.5s ease;
+    max-width: 95%;
+}
+
+.nav-btn {
+    background: none; border: none;
+    color: #64748b; font-family: 'Quicksand', sans-serif; font-size: 13px;
+    font-weight: 500; cursor: pointer; padding: 6px 12px; border-radius: 15px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.nav-btn:hover { color: #f8fafc; background: rgba(255, 255, 255, 0.1); box-shadow: 0 0 10px rgba(255,255,255,0.05); }
+.nav-btn.active { color: #f8fafc; background: rgba(255, 255, 255, 0.15); box-shadow: 0 0 15px rgba(255,255,255,0.1); }
+
+/* Bubble Wrap Refined */
+#bubble-grid {
+    display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px;
+    background: rgba(255, 255, 255, 0.02); padding: 35px; border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.8), 0 20px 40px rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+}
+.bubble {
+    width: 45px; height: 45px; border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.4), rgba(255,255,255,0.1) 40%, rgba(0,0,0,0.2) 80%);
+    box-shadow: 
+        inset 2px 2px 5px rgba(255,255,255,0.5), 
+        inset -3px -3px 8px rgba(0,0,0,0.4),
+        0 4px 8px rgba(0,0,0,0.5);
+    cursor: pointer; transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.2s, box-shadow 0.15s;
+    position: relative;
+}
+.bubble::after {
+    content: ''; position: absolute; top: 15%; left: 15%; width: 25%; height: 25%;
+    background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, transparent 70%);
+    border-radius: 50%; pointer-events: none;
+}
+.bubble:active { transform: scale(0.85); box-shadow: 0 1px 2px rgba(0,0,0,0.5); }
+.bubble.popped {
+    background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.05), rgba(0,0,0,0.3));
+    box-shadow: inset 0 3px 6px rgba(0,0,0,0.8);
+    transform: scale(0.92); opacity: 0.4; cursor: default;
+}
+.bubble.popped::after { display: none; }
+
+/* Zen Match Keys */
+.match-ui { position: absolute; top: 40px; left: 0; width: 100%; text-align: center; pointer-events: none; z-index: 10; }
+
+/* Typewriter Refined */
+#typewriter-paper {
+    width: 90%; max-width: 600px; height: 320px; color: #1e293b;
+    font-family: 'Courier New', Courier, monospace; padding: 30px 35px;
+    border-radius: 4px 4px 2px 2px; box-shadow: 0 20px 40px rgba(0,0,0,0.7), inset 0 0 40px rgba(0,0,0,0.05);
+    overflow-y: auto; white-space: pre-wrap; word-wrap: break-word;
+    font-size: 20px; margin-bottom: 35px; line-height: 28px;
+    background-color: #f4f1ea;
+    background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px);
+    background-size: 100% 28px;
+    position: relative;
+}
+.typed-char {
+    display: inline-block; position: relative; text-shadow: 0px 0px 1px rgba(0,0,0,0.3); z-index: 2;
+}
+
+.key-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+
+.tw-key {
+    width: 50px; height: 50px; border-radius: 50%;
+    background: radial-gradient(circle at 50% 10%, #f1f5f9, #cbd5e1); 
+    color: #0f172a; border: 3px solid #94a3b8; display: flex; align-items: center; justify-content: center;
+    font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 18px;
+    box-shadow: 0 6px 0 #64748b, 0 10px 10px rgba(0,0,0,0.3), inset 0 2px 3px rgba(255,255,255,0.8);
+    cursor: pointer; transition: transform 0.05s, box-shadow 0.05s;
+    user-select: none;
+}
+.tw-key.pressed {
+    transform: translateY(6px); box-shadow: 0 0px 0 #64748b, 0 2px 4px rgba(0,0,0,0.3), inset 0 2px 3px rgba(255,255,255,0.8);
+    background: radial-gradient(circle at 50% 10%, #ffffff, #e2e8f0);
+}
+
+/* Generic Canvas classes */
+.full-canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+#gardenCanvas { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%2394a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>'), auto; }
+
+#reset-garden-btn {
+    position: absolute; top: 30px; right: 30px; z-index: 20; background: rgba(0,0,0,0.5);
+    color: #94a3b8; border: 1px solid #475569; padding: 8px 16px; border-radius: 8px; cursor: pointer;
+}
+#reset-garden-btn:hover { background: rgba(0,0,0,0.8); color: white; }
