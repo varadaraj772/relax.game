@@ -25,11 +25,14 @@ class TypewriterToy extends BaseToy {
                 const btn = document.createElement('div');
                 btn.className = 'tw-key';
                 if (key === 'SPACE') {
-                    btn.style.width = '200px'; btn.style.borderRadius = '25px'; btn.textContent = '';
+                    btn.className = 'tw-key tw-key--space';
+                    btn.textContent = '';
                 } else if (key === 'BACK') {
-                    btn.style.width = '70px'; btn.style.borderRadius = '25px'; btn.textContent = '⌫';
+                    btn.className = 'tw-key tw-key--wide';
+                    btn.textContent = '⌫';
                 } else if (key === 'ENTER') {
-                    btn.style.width = '70px'; btn.style.borderRadius = '25px'; btn.textContent = '↵';
+                    btn.className = 'tw-key tw-key--wide';
+                    btn.textContent = '↵';
                 } else {
                     btn.textContent = key;
                 }

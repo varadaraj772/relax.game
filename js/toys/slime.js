@@ -29,11 +29,12 @@ class SlimeToy extends BaseToy {
         let k = 0.05; let d = 0.85; let k2 = 0.4;
         let didSquish = false;
         
+        const pullR = Math.max(70, Math.min(140, Math.min(this.width, this.height) * 0.18));
         if (this.isDragging && this.currentPointer) {
              let pulled = false;
              this.slimeVerts.forEach(v => {
                  let dx = this.currentPointer.x - v.x; let dy = this.currentPointer.y - v.y; let dist = Math.hypot(dx, dy);
-                 if (dist < 100) { v.vx += dx * 0.05 * dt; v.vy += dy * 0.05 * dt; pulled = true; }
+                 if (dist < pullR) { v.vx += dx * 0.05 * dt; v.vy += dy * 0.05 * dt; pulled = true; }
              });
              if(pulled && Math.random() < 0.1) didSquish = true;
         }

@@ -1,59 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <title>Newton's Calm Pendulum</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <div id="toy-pendulum" class="toy-container">
-        <canvas id="gameCanvas" class="full-canvas"></canvas>
-        <div id="ui-layer">
-            <div class="glass-panel" id="startBtn">
-                <h1 class="text-3xl font-medium tracking-widest mb-2 text-white">Breathe</h1>
-                <p class="text-sm text-slate-300 font-light tracking-wider">Tap anywhere to begin</p>
-            </div>
-            <div id="hint" class="absolute bottom-32 text-slate-400 text-sm tracking-widest font-light opacity-0 transition-opacity duration-1000 pointer-events-none">
-                DRAG A SPHERE TO START
-            </div>
+      <canvas id="gameCanvas" class="full-canvas"></canvas>
+      <div id="ui-layer">
+        <div class="glass-panel" id="startBtn">
+          <h1 class="text-3xl font-medium tracking-widest mb-2 text-white">
+            Breathe
+          </h1>
+          <p class="text-sm text-slate-300 font-light tracking-wider">
+            Tap anywhere to begin
+          </p>
         </div>
+        <div
+          id="hint"
+          class="absolute left-0 right-0 text-slate-400 text-xs sm:text-sm tracking-widest font-light opacity-0 transition-opacity duration-1000 pointer-events-none px-4"
+        >
+          DRAG A SPHERE TO START
+        </div>
+      </div>
     </div>
 
     <nav id="nav-bar">
-        <a href="index.html" class="nav-btn active">Pendulum</a>
-        <a href="bubbles.html" class="nav-btn">Bubbles</a>
-        <a href="typewriter.html" class="nav-btn">Typewriter</a>
-        <a href="shatter.html" class="nav-btn">Shatter</a>
-        <a href="water.html" class="nav-btn">Pond</a>
-        <a href="garden.html" class="nav-btn">Garden</a>
-        <a href="slime.html" class="nav-btn">Slime</a>
+      <a href="index.html" class="nav-btn active">Pendulum</a>
+      <a href="bubbles.html" class="nav-btn">Bubbles</a>
+      <a href="typewriter.html" class="nav-btn">Typewriter</a>
+      <a href="shatter.html" class="nav-btn">Shatter</a>
+      <a href="water.html" class="nav-btn">Pond</a>
+      <a href="garden.html" class="nav-btn">Garden</a>
+      <a href="slime.html" class="nav-btn">Slime</a>
     </nav>
 
     <script src="js/core/audio.js"></script>
     <script src="js/core/engine.js"></script>
     <script src="js/toys/pendulum.js"></script>
     <script>
-        const toy = new PendulumToy();
-        const engine = new GameEngine(toy);
-        
-        const startBtn = document.getElementById('startBtn');
-        startBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            window.audioManager.init();
-            startBtn.classList.add('fade-out');
-            setTimeout(() => {
-                startBtn.style.display = 'none';
-                document.getElementById('hint').style.opacity = '1';
-                setTimeout(() => { document.getElementById('hint').style.opacity = '0'; }, 4000);
-            }, 300);
-            engine.start();
-            // Start with a slight movement
-            toy.pendulums[toy.NUM_BALLS - 1].angle = -Math.PI / 4;
-            toy.pendulums[toy.NUM_BALLS - 1].updatePosition();
-        });
+      const toy = new PendulumToy();
+      const engine = new GameEngine(toy);
+
+      const startBtn = document.getElementById("startBtn");
+      startBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        window.audioManager.init();
+        startBtn.classList.add("fade-out");
+        setTimeout(() => {
+          startBtn.style.display = "none";
+          document.getElementById("hint").style.opacity = "1";
+          setTimeout(() => {
+            document.getElementById("hint").style.opacity = "0";
+          }, 4000);
+        }, 300);
+        engine.start();
+        // Start with a slight movement
+        toy.pendulums[toy.NUM_BALLS - 1].angle = -Math.PI / 4;
+        toy.pendulums[toy.NUM_BALLS - 1].updatePosition();
+      });
     </script>
-</body>
+  </body>
 </html>

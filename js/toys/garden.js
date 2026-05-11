@@ -25,13 +25,43 @@ class GardenToy extends BaseToy {
     }
 
     initSand(ctx) {
-        if(!ctx) return;
+        if (!ctx) return;
+        const w = Math.max(1, Math.floor(this.width));
+        const h = Math.max(1, Math.floor(this.height));
         ctx.fillStyle = '#292524';
-        ctx.fillRect(0, 0, this.width, this.height);
-        ctx.fillStyle = '#44403c';
-        for(let i=0; i<30000; i++) {
-            ctx.fillRect(Math.random()*this.width, Math.random()*this.height, 1.5, 1.5);
+        ctx.fillRect(0, 0, w, h);
+        const area = w * h;
+        const specks = Math.min(26000, Math.max(7000, Math.floor(area * 0.042)));
+        const maxImagePixels = 2_200_000;
+        if (area <= maxImagePixels) {
+            const img = ctx.createImageData(w, h);
+            const data = img.data;
+            const baseR = 41;
+            const baseG = 39;
+            const baseB = 36;
+            for (let n = 0; n < specks; n++) {
+                const x = (Math.random() * w) | 0;
+                const y = (Math.random() * h) | 0;
+                const i = (y * w + x) << 2;
+                const v = (Math.random() * 40) | 0;
+                data[i] = baseR + v;
+                data[i + 1] = baseG + v;
+                data[i + 2] = baseB + v;
+                data[i + 3] = 255;
+            }
+            ctx.putImageData(img, 0, 0);
+        } else {
+            ctx.fillStyle = '#44403c';
+            const nRect = Math.min(32000, Math.floor(area * 0.035));
+            for (let n = 0; n < nRect; n++) {
+                ctx.fillRect(Math.random() * w, Math.random() * h, 2, 2);
+            }
         }
+    }
+
+    resize(width, height) {
+        super.resize(width, height);
+        if (this.ctx) this.initSand(this.ctx);
     }
 
     manageRakeAudio(speed) {

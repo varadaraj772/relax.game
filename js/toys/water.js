@@ -2,12 +2,48 @@ class WaterToy extends BaseToy {
     constructor() {
         super();
         this.ripples = [];
-        this.koiFish = [
-            {x: 100, y: 100, tx: 300, ty: 200, speed: 0.3, color: 'rgba(249, 115, 22, 0.3)', r: 40, angle: 0},
-            {x: 400, y: 300, tx: 100, ty: 500, speed: 0.25, color: 'rgba(234, 179, 8, 0.3)', r: 35, angle: 0},
-            {x: 600, y: 150, tx: 200, ty: 100, speed: 0.35, color: 'rgba(226, 232, 240, 0.25)', r: 45, angle: 0}
-        ];
+        this.koiFish = [];
         this.lastRippleTime = 0;
+        this._bgGrad = null;
+        this._bgW = 0;
+        this._bgH = 0;
+        this._placeKoi(this.width || window.innerWidth, this.height || window.innerHeight);
+    }
+
+    _placeKoi(w, h) {
+        const pad = 80;
+        const ww = Math.max(pad * 2, w);
+        const hh = Math.max(pad * 2, h);
+        const rel = [
+            { x: 0.12, y: 0.18, tx: 0.45, ty: 0.28, speed: 0.3, color: 'rgba(249, 115, 22, 0.3)', r: 0.055 },
+            { x: 0.55, y: 0.42, tx: 0.18, ty: 0.72, speed: 0.25, color: 'rgba(234, 179, 8, 0.3)', r: 0.048 },
+            { x: 0.72, y: 0.22, tx: 0.32, ty: 0.16, speed: 0.35, color: 'rgba(226, 232, 240, 0.25)', r: 0.062 }
+        ];
+        this.koiFish = rel.map((d) => ({
+            x: d.x * ww,
+            y: d.y * hh,
+            tx: d.tx * ww,
+            ty: d.ty * hh,
+            speed: d.speed,
+            color: d.color,
+            r: Math.min(50, Math.max(22, d.r * Math.min(ww, hh))),
+            angle: 0
+        }));
+    }
+
+    resize(width, height) {
+        super.resize(width, height);
+        this._bgGrad = null;
+        if (!this.koiFish.length) {
+            this._placeKoi(width, height);
+            return;
+        }
+        for (const k of this.koiFish) {
+            k.x = Math.min(Math.max(k.x, 40), width - 40);
+            k.y = Math.min(Math.max(k.y, 40), height - 40);
+            k.tx = Math.min(Math.max(k.tx, 40), width - 40);
+            k.ty = Math.min(Math.max(k.ty, 40), height - 40);
+        }
     }
 
     update(dt) {
@@ -43,10 +79,17 @@ class WaterToy extends BaseToy {
     }
 
     draw(ctx) {
-        const bgGrad = ctx.createRadialGradient(this.width/2, this.height/2, 0, this.width/2, this.height/2, this.width);
-        bgGrad.addColorStop(0, '#0f172a');
-        bgGrad.addColorStop(1, '#020617');
-        ctx.fillStyle = bgGrad; 
+        if (!this._bgGrad || this._bgW !== this.width || this._bgH !== this.height) {
+            const cx = this.width / 2;
+            const cy = this.height / 2;
+            const rr = Math.max(this.width, this.height);
+            this._bgGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr);
+            this._bgGrad.addColorStop(0, '#0f172a');
+            this._bgGrad.addColorStop(1, '#020617');
+            this._bgW = this.width;
+            this._bgH = this.height;
+        }
+        ctx.fillStyle = this._bgGrad;
         ctx.fillRect(0, 0, this.width, this.height);
 
         for (let k of this.koiFish) {

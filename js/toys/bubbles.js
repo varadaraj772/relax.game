@@ -3,6 +3,7 @@ class BubbleToy extends BaseToy {
         super();
         this.grid = document.getElementById('bubble-grid');
         this.resetBtn = document.getElementById('reset-bubbles');
+        this._onGridPointerDown = this._onGridPointerDown.bind(this);
     }
 
     init() {
@@ -16,20 +17,25 @@ class BubbleToy extends BaseToy {
         }
     }
 
+    _onGridPointerDown(e) {
+        const b = e.target.closest('.bubble');
+        if (!b || b.classList.contains('popped')) return;
+        b.classList.add('popped');
+        window.audioManager.playPop();
+        window.audioManager.init();
+    }
+
     initBubbles() {
         if (!this.grid) return;
+        this.grid.removeEventListener('pointerdown', this._onGridPointerDown);
         this.grid.innerHTML = '';
-        for (let i = 0; i < 48; i++) {
+        const w = this.width || window.innerWidth;
+        const count = w < 480 ? 36 : w < 900 ? 42 : 48;
+        for (let i = 0; i < count; i++) {
             const b = document.createElement('div');
             b.className = 'bubble';
-            b.addEventListener('pointerdown', () => {
-                if (!b.classList.contains('popped')) {
-                    b.classList.add('popped');
-                    window.audioManager.playPop();
-                    window.audioManager.init();
-                }
-            });
             this.grid.appendChild(b);
         }
+        this.grid.addEventListener('pointerdown', this._onGridPointerDown);
     }
 }

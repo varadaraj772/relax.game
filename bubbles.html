@@ -1,36 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <title>Bubble Pop - Newton's Calm</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <div id="toy-bubble" class="toy-container">
-        <div id="bubble-grid"></div>
-        <button id="reset-bubbles" class="mt-8 text-slate-400 hover:text-white tracking-widest text-sm transition-colors uppercase">Get Fresh Sheet</button>
+      <div id="bubble-grid"></div>
+      <button
+        id="reset-bubbles"
+        class="mt-8 text-slate-400 hover:text-white tracking-widest text-sm transition-colors uppercase"
+      >
+        Get Fresh Sheet
+      </button>
     </div>
 
     <nav id="nav-bar">
-        <a href="index.html" class="nav-btn">Pendulum</a>
-        <a href="bubbles.html" class="nav-btn active">Bubbles</a>
-        <a href="typewriter.html" class="nav-btn">Typewriter</a>
-        <a href="shatter.html" class="nav-btn">Shatter</a>
-        <a href="water.html" class="nav-btn">Pond</a>
-        <a href="garden.html" class="nav-btn">Garden</a>
-        <a href="slime.html" class="nav-btn">Slime</a>
+      <a href="index.html" class="nav-btn">Pendulum</a>
+      <a href="bubbles.html" class="nav-btn active">Bubbles</a>
+      <a href="typewriter.html" class="nav-btn">Typewriter</a>
+      <a href="shatter.html" class="nav-btn">Shatter</a>
+      <a href="water.html" class="nav-btn">Pond</a>
+      <a href="garden.html" class="nav-btn">Garden</a>
+      <a href="slime.html" class="nav-btn">Slime</a>
     </nav>
 
     <script src="js/core/audio.js"></script>
     <script src="js/core/engine.js"></script>
     <script src="js/toys/bubbles.js"></script>
     <script>
-        const toy = new BubbleToy();
-        const engine = new GameEngine(toy);
-        engine.start();
+      const toy = new BubbleToy();
+      const engine = new GameEngine(toy);
+      engine.start();
     </script>
-</body>
+  </body>
 </html>

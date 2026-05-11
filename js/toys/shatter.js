@@ -92,8 +92,11 @@ class ShatterToy extends BaseToy {
             ctx.lineWidth = 1; ctx.fill(); ctx.stroke(); ctx.restore();
         }
         if (this.isShattered && this.glassShards.length < 30) {
-            ctx.fillStyle = `rgba(148, 163, 184, ${1 - this.glassShards.length/30})`; ctx.font = '300 18px Quicksand';
-            ctx.textAlign = 'center'; ctx.fillText('TAP FOR NEXT', this.width/2, this.height/2 + 180);
+            const fontPx = Math.max(14, Math.min(20, this.width * 0.04));
+            ctx.fillStyle = `rgba(148, 163, 184, ${1 - this.glassShards.length/30})`;
+            ctx.font = `300 ${fontPx}px Quicksand, sans-serif`;
+            ctx.textAlign = 'center';
+            ctx.fillText('TAP FOR NEXT', this.width / 2, Math.min(this.height - 24, this.height * 0.88));
         }
     }
 

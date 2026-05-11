@@ -43,6 +43,9 @@ class PendulumToy extends BaseToy {
         this.pendulums = [];
         this.isDragging = false;
         this.draggedPendulum = null;
+        this._bgGrad = null;
+        this._bgW = 0;
+        this._bgH = 0;
     }
 
     init() {
@@ -63,6 +66,7 @@ class PendulumToy extends BaseToy {
 
     resize(width, height) {
         super.resize(width, height);
+        this._bgGrad = null;
         this.initPendulums();
     }
 
@@ -93,9 +97,15 @@ class PendulumToy extends BaseToy {
     }
 
     draw(ctx) {
-        const bgGrad = ctx.createRadialGradient(this.width/2, this.height/2, 0, this.width/2, this.height/2, this.width);
-        bgGrad.addColorStop(0, '#1e293b'); bgGrad.addColorStop(1, '#0f172a');
-        ctx.fillStyle = bgGrad; ctx.fillRect(0, 0, this.width, this.height);
+        if (!this._bgGrad || this._bgW !== this.width || this._bgH !== this.height) {
+            this._bgGrad = ctx.createRadialGradient(this.width / 2, this.height / 2, 0, this.width / 2, this.height / 2, Math.max(this.width, this.height));
+            this._bgGrad.addColorStop(0, '#1e293b');
+            this._bgGrad.addColorStop(1, '#0f172a');
+            this._bgW = this.width;
+            this._bgH = this.height;
+        }
+        ctx.fillStyle = this._bgGrad;
+        ctx.fillRect(0, 0, this.width, this.height);
         if (this.pendulums.length > 0) {
             const pFirst = this.pendulums[0]; const pLast = this.pendulums[this.pendulums.length - 1];
             ctx.beginPath(); ctx.moveTo(pFirst.originX - 20, pFirst.originY); ctx.lineTo(pLast.originX + 20, pLast.originY);
@@ -107,17 +117,26 @@ class PendulumToy extends BaseToy {
     }
 
     getPointerPos(e) {
-        return e.touches ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : { x: e.clientX, y: e.clientY };
+        if (e.touches && e.touches.length) {
+            return { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        }
+        return { x: e.clientX, y: e.clientY };
     }
 
     handlePointerDown(e) {
         window.audioManager.init();
         const pos = this.getPointerPos(e);
         for (let p of this.pendulums) {
-            if (Math.hypot(pos.x - p.x, pos.y - p.y) < p.radius * 1.5) {
+            const hitR = p.radius * (window.innerWidth < 600 ? 2 : 1.5);
+            if (Math.hypot(pos.x - p.x, pos.y - p.y) < hitR) {
                 this.isDragging = true;
                 this.draggedPendulum = p;
                 this.draggedPendulum.aVelocity = 0;
+                if (e.target && typeof e.target.setPointerCapture === 'function' && e.pointerId != null) {
+                    try {
+                        e.target.setPointerCapture(e.pointerId);
+                    } catch (_) {}
+                }
                 break;
             }
         }

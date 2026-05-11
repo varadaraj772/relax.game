@@ -1,37 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <title>Zen Garden - Newton's Calm</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <div id="toy-garden" class="toy-container">
-        <button id="reset-garden-btn">Smooth Sand</button>
-        <canvas id="gardenCanvas" class="full-canvas"></canvas>
+      <button id="reset-garden-btn">Smooth Sand</button>
+      <canvas id="gardenCanvas" class="full-canvas"></canvas>
     </div>
 
     <nav id="nav-bar">
-        <a href="index.html" class="nav-btn">Pendulum</a>
-        <a href="bubbles.html" class="nav-btn">Bubbles</a>
-        <a href="typewriter.html" class="nav-btn">Typewriter</a>
-        <a href="shatter.html" class="nav-btn">Shatter</a>
-        <a href="water.html" class="nav-btn">Pond</a>
-        <a href="garden.html" class="nav-btn active">Garden</a>
-        <a href="slime.html" class="nav-btn">Slime</a>
+      <a href="index.html" class="nav-btn">Pendulum</a>
+      <a href="bubbles.html" class="nav-btn">Bubbles</a>
+      <a href="typewriter.html" class="nav-btn">Typewriter</a>
+      <a href="shatter.html" class="nav-btn">Shatter</a>
+      <a href="water.html" class="nav-btn">Pond</a>
+      <a href="garden.html" class="nav-btn active">Garden</a>
+      <a href="slime.html" class="nav-btn">Slime</a>
     </nav>
 
     <script src="js/core/audio.js"></script>
     <script src="js/core/engine.js"></script>
     <script src="js/toys/garden.js"></script>
     <script>
-        const toy = new GardenToy();
-        const engine = new GameEngine(toy);
-        toy.setContext(engine.ctx);
-        engine.start();
+      const toy = new GardenToy();
+      const engine = new GameEngine(toy);
+      toy.setContext(engine.ctx);
+      engine.start();
     </script>
-</body>
+  </body>
 </html>
