@@ -6,36 +6,178 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Slime Simulator - Newton's Calm</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Slime Simulator: A Soothing Squish Toy | Newton's Calm</title>
+    <meta
+      name="description"
+      content="Pull, stretch, and squish a soft, responsive slime blob. Use a pointer or keyboard and enjoy gentle sound effects in this playful relaxation toy."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+    <meta name="author" content="Newton's Calm" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="slime.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Newton's Calm" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Slime Simulator: A Soothing Squish Toy | Newton's Calm"
+    />
+    <meta
+      property="og:description"
+      content="Pull, stretch, and squish a soft, responsive slime blob. Use a pointer or keyboard and enjoy gentle sound effects in this playful relaxation toy."
+    />
+    <meta property="og:url" content="slime.html" />
+    <meta property="og:image" content="assets/social/slime.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Newton's Calm relaxing games gallery" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Slime Simulator: A Soothing Squish Toy | Newton's Calm"
+    />
+    <meta
+      name="twitter:description"
+      content="Pull, stretch, and squish a soft, responsive slime blob. Use a pointer or keyboard and enjoy gentle sound effects in this playful relaxation toy."
+    />
+    <meta name="twitter:image" content="assets/social/slime.png" />
+    <meta name="twitter:image:alt" content="Newton's Calm relaxing games gallery" />
+    <link rel="manifest" href="manifest.webmanifest" />
     <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Slime Simulator",
+        "description": "Pull, stretch, and squish a soft, responsive slime blob. Use a pointer or keyboard and enjoy gentle sound effects in this playful relaxation toy.",
+        "url": "slime.html",
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "playMode": "Single",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "index.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Slime Simulator",
+            "item": "slime.html"
+          }
+        ]
+      }
+    </script>
   </head>
-  <body>
-    <div id="toy-slime" class="toy-container">
-      <div class="match-ui">
-        <div class="text-slate-400 tracking-widest uppercase text-sm mb-2">
-          Pull and squish
+  <body class="toy-page">
+    <a class="skip-link" href="#slimeCanvas">Skip to the slime</a>
+    <main id="main-content">
+      <h1 class="sr-only">Slime Simulator</h1>
+      <div id="toy-slime" class="toy-container">
+        <div class="match-ui">
+          <p id="slime-instructions" class="toy-instruction">
+            Pull the slime with a pointer, or focus the canvas and use the arrow
+            keys. Press Space or Enter to squish.
+          </p>
         </div>
+        <canvas
+          id="slimeCanvas"
+          class="full-canvas"
+          tabindex="0"
+          aria-label="Interactive slime toy"
+          aria-describedby="slime-instructions"
+          aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter Space"
+        >
+          A soft slime blob that stretches and squishes when pulled.
+        </canvas>
       </div>
-      <canvas id="slimeCanvas" class="full-canvas"></canvas>
-    </div>
 
-    <nav id="nav-bar">
-      <a href="index.html" class="nav-btn">Pendulum</a>
+      <div class="utility-controls" aria-label="Toy controls">
+        <button
+          id="sound-toggle"
+          class="utility-btn"
+          type="button"
+          aria-pressed="true"
+          aria-label="Mute sound"
+          title="Mute sound"
+        >
+          <span class="control-icon" aria-hidden="true">♪</span>
+          <span class="control-label">Sound on</span>
+        </button>
+        <button
+          id="motion-toggle"
+          class="utility-btn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Pause animation"
+          title="Pause animation"
+          hidden
+        >
+          <span class="control-icon" aria-hidden="true">Ⅱ</span>
+          <span class="control-label">Pause</span>
+        </button>
+      </div>
+      <details class="toy-about">
+        <summary>How to play</summary>
+        <div class="toy-about-body">
+          <h2 id="slime-about-title">How to play with the Slime</h2>
+          <p>Stretch and squish a soft, springy blob that slowly settles back into shape. It is a playful reset for restless hands.</p>
+          <ul><li>Drag to pull the jelly.</li><li>Release to let it recoil.</li><li>Arrow keys pull from the keyboard cursor.</li><li>Space or Enter adds a squash impulse.</li></ul>
+        </div>
+      </details>
+    </main>
+
+    <nav id="nav-bar" aria-label="Relaxation toys">
+      <a href="index.html" class="nav-btn">Gallery</a>
+      <a href="pendulum.html" class="nav-btn">Pendulum</a>
       <a href="bubbles.html" class="nav-btn">Bubbles</a>
       <a href="typewriter.html" class="nav-btn">Typewriter</a>
       <a href="shatter.html" class="nav-btn">Shatter</a>
       <a href="water.html" class="nav-btn">Pond</a>
       <a href="garden.html" class="nav-btn">Garden</a>
-      <a href="slime.html" class="nav-btn active">Slime</a>
+      <a href="slime.html" class="nav-btn active" aria-current="page">Slime</a>
+      <a href="breathe.html" class="nav-btn">Breathe</a>
+      <a href="flow.html" class="nav-btn">Flow</a>
+      <a href="ripples.html" class="nav-btn">Ripples</a>
+      <a href="sandfall.html" class="nav-btn">Sandfall</a>
+      <a href="constellations.html" class="nav-btn">Constellations</a>
     </nav>
 
+    <noscript>
+      <p class="noscript-message">
+        JavaScript is needed to play this relaxation toy.
+      </p>
+    </noscript>
+
     <script src="js/core/audio.js"></script>
+    <script src="js/core/ui.js"></script>
     <script src="js/core/engine.js"></script>
+    <script src="js/core/offline.js"></script>
     <script src="js/toys/slime.js"></script>
     <script>
       const toy = new SlimeToy();
       const engine = new GameEngine(toy);
+      new CalmUI(engine);
       engine.start();
     </script>
   </body>

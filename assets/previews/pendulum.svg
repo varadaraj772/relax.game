@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Five polished pendulum spheres in quiet motion</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#142433"/>
+      <stop offset=".55" stop-color="#0c1b28"/>
+      <stop offset="1" stop-color="#07121d"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".48" cy=".4" r=".62">
+      <stop stop-color="#365465" stop-opacity=".68"/>
+      <stop offset=".55" stop-color="#1b3443" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#07121d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rail" x2="0" y2="1">
+      <stop stop-color="#e3edf0"/>
+      <stop offset=".22" stop-color="#8c9da7"/>
+      <stop offset=".55" stop-color="#425463"/>
+      <stop offset="1" stop-color="#172936"/>
+    </linearGradient>
+    <radialGradient id="ball" cx=".3" cy=".23" r=".78">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".16" stop-color="#e7eff1"/>
+      <stop offset=".48" stop-color="#9aabb5"/>
+      <stop offset=".76" stop-color="#485c6b"/>
+      <stop offset="1" stop-color="#1b2b38"/>
+    </radialGradient>
+    <radialGradient id="cast" cx=".35" cy=".22" r=".8">
+      <stop stop-color="#e6fffb"/>
+      <stop offset=".38" stop-color="#92c7c6"/>
+      <stop offset="1" stop-color="#183c48"/>
+    </radialGradient>
+    <radialGradient id="floor">
+      <stop stop-color="#020910" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#020910" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000713" flood-opacity=".6"/>
+    </filter>
+    <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="8" r=".6" fill="#d7eeef" opacity=".1"/>
+      <circle cx="20" cy="22" r=".45" fill="#d7eeef" opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#halo)"/>
+  <path d="M278 0h86l142 332H170z" fill="#b5e5df" opacity=".025"/>
+  <rect width="640" height="400" fill="url(#grain)"/>
+  <ellipse cx="308" cy="343" rx="174" ry="26" fill="url(#floor)" filter="url(#blur)"/>
+  <ellipse cx="485" cy="348" rx="47" ry="11" fill="#020910" opacity=".35" filter="url(#blur)"/>
+  <path d="M423 281A170 170 0 0 0 496 205" fill="none" stroke="#6ad8cb" stroke-width="1.4" stroke-dasharray="3 9" opacity=".35"/>
+  <g fill="none" stroke="#c3d4dc" stroke-width="1.4" opacity=".42">
+    <path d="M191 113v168"/>
+    <path d="M249 113v168"/>
+    <path d="M307 113v168"/>
+    <path d="M365 113v168"/>
+    <path d="M423 113 496 204"/>
+  </g>
+  <g filter="url(#soft)">
+    <rect x="167" y="103" width="290" height="13" rx="6.5" fill="url(#rail)"/>
+    <path d="M176 106h272" stroke="#f4fbfc" stroke-width="1.4" stroke-linecap="round" opacity=".68"/>
+    <g fill="#b9c8ce" stroke="#203440" stroke-width="1">
+      <circle cx="191" cy="111" r="4"/>
+      <circle cx="249" cy="111" r="4"/>
+      <circle cx="307" cy="111" r="4"/>
+      <circle cx="365" cy="111" r="4"/>
+      <circle cx="423" cy="111" r="4"/>
+    </g>
+  </g>
+  <g filter="url(#soft)">
+    <g>
+      <circle cx="191" cy="282" r="29" fill="url(#ball)"/>
+      <circle cx="182" cy="272" r="7" fill="#fff" opacity=".58"/>
+      <path d="M172 293c10 10 28 12 40 2" fill="none" stroke="#9edbd5" stroke-width="1.4" opacity=".38"/>
+    </g>
+    <g>
+      <circle cx="249" cy="282" r="29" fill="url(#ball)"/>
+      <circle cx="240" cy="272" r="7" fill="#fff" opacity=".58"/>
+      <path d="M230 293c10 10 28 12 40 2" fill="none" stroke="#9edbd5" stroke-width="1.4" opacity=".38"/>
+    </g>
+    <g>
+      <circle cx="307" cy="282" r="29" fill="url(#ball)"/>
+      <circle cx="298" cy="272" r="7" fill="#fff" opacity=".58"/>
+      <path d="M288 293c10 10 28 12 40 2" fill="none" stroke="#9edbd5" stroke-width="1.4" opacity=".38"/>
+    </g>
+    <g>
+      <circle cx="365" cy="282" r="29" fill="url(#ball)"/>
+      <circle cx="356" cy="272" r="7" fill="#fff" opacity=".58"/>
+      <path d="M346 293c10 10 28 12 40 2" fill="none" stroke="#9edbd5" stroke-width="1.4" opacity=".38"/>
+    </g>
+    <g>
+      <circle cx="496" cy="205" r="29" fill="url(#cast)"/>
+      <circle cx="487" cy="195" r="7.5" fill="#fff" opacity=".74"/>
+      <path d="M477 216c10 10 28 12 40 2" fill="none" stroke="#d9fffa" stroke-width="1.4" opacity=".55"/>
+      <circle cx="496" cy="205" r="27.5" fill="none" stroke="#bafff4" stroke-width=".8" opacity=".42"/>
+    </g>
+  </g>
+  <g fill="#c6f5ed">
+    <circle cx="139" cy="147" r="1.5" opacity=".24"/>
+    <circle cx="481" cy="128" r="1.2" opacity=".3"/>
+    <circle cx="505" cy="259" r="1.6" opacity=".18"/>
+    <circle cx="163" cy="284" r="1" opacity=".2"/>
+  </g>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#c5e3e5" stroke-opacity=".07"/>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Luminous blue-green water with soft intersecting ripple rings</title>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2=".72" y2="1">
+      <stop stop-color="#082f3d"/>
+      <stop offset=".46" stop-color="#042735"/>
+      <stop offset="1" stop-color="#011522"/>
+    </linearGradient>
+    <radialGradient id="depthLight" cx=".38" cy=".23" r=".86">
+      <stop stop-color="#2b747b" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#0d4b59" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#021522" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centerLight" cx=".56" cy=".55" r=".6">
+      <stop stop-color="#17616b" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#042431" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx=".5" cy=".47" r=".72">
+      <stop offset=".42" stop-color="#010b14" stop-opacity="0"/>
+      <stop offset="1" stop-color="#010a13" stop-opacity=".7"/>
+    </radialGradient>
+    <radialGradient id="dropGlow">
+      <stop stop-color="#e4fff7" stop-opacity=".92"/>
+      <stop offset=".12" stop-color="#a7eee3" stop-opacity=".56"/>
+      <stop offset=".48" stop-color="#4eb7bd" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#25869d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringLight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7fff4" stop-opacity=".18"/>
+      <stop offset=".36" stop-color="#a9f1e5" stop-opacity=".92"/>
+      <stop offset=".7" stop-color="#65c6ce" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#8fe8df" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="sheen" x2="1" y2="0">
+      <stop stop-color="#b8f7eb" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c9fff2" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#9ce9e0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="wideGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <g id="rippleSet" fill="none" stroke="url(#ringLight)">
+      <ellipse rx="34" ry="25" stroke-width="4" opacity=".2" filter="url(#softGlow)"/>
+      <ellipse rx="34" ry="25" stroke-width="1.2" opacity=".82"/>
+      <ellipse rx="61" ry="45" stroke-width="3.4" opacity=".14" filter="url(#softGlow)"/>
+      <ellipse rx="61" ry="45" stroke-width="1.05" opacity=".64"/>
+      <ellipse rx="94" ry="69" stroke-width="1" opacity=".43"/>
+      <ellipse rx="132" ry="97" stroke-width=".85" opacity=".27"/>
+      <ellipse rx="177" ry="130" stroke-width=".75" opacity=".14"/>
+      <ellipse rx="229" ry="168" stroke-width=".7" opacity=".07"/>
+    </g>
+    <pattern id="grain" width="29" height="27" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="8" r=".65" fill="#c8f4e9" opacity=".07"/>
+      <circle cx="22" cy="19" r=".45" fill="#9cd6d5" opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#water)"/>
+  <rect width="640" height="400" fill="url(#depthLight)"/>
+  <rect width="640" height="400" fill="url(#centerLight)"/>
+  <g fill="none" stroke="#8ddbd4" stroke-linecap="round" opacity=".13">
+    <path d="M-20 73c53-19 89 12 139 1s76-25 129-9 88 13 137-3 91-19 151-2" stroke-width="1"/>
+    <path d="M-28 104c48-13 82 9 128 0s78-17 124-5 83 9 132-4 94-13 145-1 80 8 121-2" stroke-width=".7" opacity=".55"/>
+    <path d="M-15 303c58-20 100 9 148-2s85-22 132-5 87 12 137-3 91-16 145-1 78 7 119-3" stroke-width=".9"/>
+    <path d="M28 341c44-11 77 6 116 0s72-13 112-3 82 8 124-2 88-10 132-1 77 5 115-4" stroke-width=".65" opacity=".5"/>
+  </g>
+  <g transform="translate(384 218) rotate(-7)">
+    <use href="#rippleSet"/>
+  </g>
+  <g transform="translate(173 126) rotate(8) scale(.58)" opacity=".68">
+    <use href="#rippleSet"/>
+  </g>
+  <g transform="translate(515 318) rotate(-12) scale(.34)" opacity=".32">
+    <use href="#rippleSet"/>
+  </g>
+  <g fill="none" stroke="url(#sheen)" stroke-linecap="round">
+    <path d="M91 236c52-12 93-8 137 1" stroke-width="2" opacity=".24"/>
+    <path d="M406 91c55-9 99-4 141 7" stroke-width="1.5" opacity=".18"/>
+    <path d="M396 324c48 8 94 5 137-4" stroke-width="1.4" opacity=".15"/>
+  </g>
+  <ellipse cx="384" cy="218" rx="58" ry="42" fill="url(#dropGlow)" opacity=".38" filter="url(#wideGlow)"/>
+  <ellipse cx="384" cy="218" rx="22" ry="16" fill="url(#dropGlow)"/>
+  <ellipse cx="173" cy="126" rx="17" ry="12" fill="url(#dropGlow)" opacity=".62"/>
+  <circle cx="174" cy="126" r="2" fill="#eafff8" opacity=".8"/>
+  <circle cx="384" cy="218" r="2.2" fill="#effff9" opacity=".9"/>
+  <rect width="640" height="400" fill="url(#grain)"/>
+  <rect width="640" height="400" fill="url(#vignette)"/>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#bce9e2" stroke-opacity=".07"/>
+</svg>

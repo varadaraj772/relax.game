@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Newton's Calm — Relaxing Games for a Quieter Moment</title>
+  <desc id="desc">Newton's Calm presents seven calming toys: pendulum, bubbles, typewriter, shatter, pond, garden, and slime.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071a21"/>
+      <stop offset=".5" stop-color="#0c3036"/>
+      <stop offset="1" stop-color="#061923"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".73" cy=".39" r=".58">
+      <stop stop-color="#4a8f89" stop-opacity=".36"/>
+      <stop offset=".48" stop-color="#1d5b60" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#071a21" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm" cx=".12" cy=".02" r=".65">
+      <stop stop-color="#b7935e" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#071a21" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x2=".7" y2="1">
+      <stop stop-color="#e0f7f1" stop-opacity=".095"/>
+      <stop offset=".45" stop-color="#b1d7d2" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#03131c" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#defff7" stop-opacity=".42"/>
+      <stop offset=".5" stop-color="#a4d7d0" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#76b9b6" stop-opacity=".24"/>
+    </linearGradient>
+    <radialGradient id="metal" cx=".3" cy=".22" r=".8">
+      <stop stop-color="#fff"/>
+      <stop offset=".28" stop-color="#d5e2e4"/>
+      <stop offset=".68" stop-color="#6e858f"/>
+      <stop offset="1" stop-color="#263e49"/>
+    </radialGradient>
+    <radialGradient id="miniBubble" cx=".3" cy=".25" r=".8">
+      <stop stop-color="#fff" stop-opacity=".76"/>
+      <stop offset=".32" stop-color="#b8dedf" stop-opacity=".28"/>
+      <stop offset=".78" stop-color="#1a4656" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#06151f" stop-opacity=".8"/>
+    </radialGradient>
+    <linearGradient id="miniGlass" x2="1" y2=".7">
+      <stop stop-color="#e1fffa" stop-opacity=".56"/>
+      <stop offset=".45" stop-color="#79c6ca" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#9ee7e2" stop-opacity=".3"/>
+    </linearGradient>
+    <radialGradient id="slime" cx=".3" cy=".2" r=".85">
+      <stop stop-color="#bcfff0"/>
+      <stop offset=".35" stop-color="#43d9c4"/>
+      <stop offset="1" stop-color="#08626a"/>
+    </radialGradient>
+    <linearGradient id="sand" x2=".7" y2="1">
+      <stop stop-color="#e2c99a"/>
+      <stop offset="1" stop-color="#9e774e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#00060d" flood-opacity=".48"/>
+    </filter>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+    <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="9" r=".7" fill="#d5eee8" opacity=".075"/>
+      <circle cx="24" cy="23" r=".55" fill="#d5eee8" opacity=".05"/>
+    </pattern>
+    <g id="galleryCard">
+      <rect width="112" height="154" rx="22" fill="url(#card)" stroke="url(#edge)"/>
+      <path d="M24 2h64q22 0 22 22" fill="none" stroke="#f0fffb" stroke-width="1" opacity=".24"/>
+    </g>
+    <g id="pendulumMini">
+      <path d="M18 20h76" stroke="#b5c8cb" stroke-width="3" stroke-linecap="round"/>
+      <g stroke="#d9e7e7" stroke-opacity=".55" stroke-width="1">
+        <path d="M27 20v48M43 20v48M59 20v48M75 20l19-18"/>
+      </g>
+      <g fill="url(#metal)">
+        <circle cx="27" cy="70" r="9"/>
+        <circle cx="43" cy="70" r="9"/>
+        <circle cx="59" cy="70" r="9"/>
+        <circle cx="94" cy="48" r="9"/>
+      </g>
+      <circle cx="24" cy="67" r="2.3" fill="#fff" opacity=".72"/>
+      <circle cx="91" cy="45" r="2.3" fill="#e0fff8" opacity=".8"/>
+    </g>
+    <g id="bubblesMini">
+      <g fill="url(#miniBubble)" stroke="#d8f5f1" stroke-opacity=".3">
+        <circle cx="25" cy="26" r="12"/><circle cx="50" cy="26" r="12"/><circle cx="75" cy="26" r="12"/>
+        <circle cx="25" cy="51" r="12"/><circle cx="50" cy="51" r="12"/><circle cx="75" cy="51" r="12"/>
+        <circle cx="25" cy="76" r="12"/><circle cx="50" cy="76" r="12"/><circle cx="75" cy="76" r="12"/>
+      </g>
+      <circle cx="50" cy="51" r="10" fill="#061923" stroke="#6d9da3" stroke-opacity=".24"/>
+      <g fill="#fff" opacity=".62">
+        <circle cx="21" cy="22" r="2.5"/><circle cx="46" cy="22" r="2.5"/><circle cx="71" cy="22" r="2.5"/>
+        <circle cx="21" cy="47" r="2.5"/><circle cx="46" cy="72" r="2.5"/>
+      </g>
+      <circle cx="50" cy="76" r="12" fill="#52d6c6" fill-opacity=".28" stroke="#91f4e4" stroke-opacity=".56"/>
+    </g>
+    <g id="typewriterMini">
+      <rect x="30" y="11" width="52" height="42" rx="3" fill="#eee8d9"/>
+      <path d="M38 25h23M38 32h35M38 39h29" stroke="#59645f" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+      <rect x="27" y="7" width="58" height="7" rx="3.5" fill="#71878e"/>
+      <g fill="#dce6e7" stroke="#f6ffff" stroke-opacity=".5">
+        <circle cx="23" cy="68" r="8"/><circle cx="43" cy="68" r="8"/><circle cx="63" cy="68" r="8"/><circle cx="83" cy="68" r="8"/>
+        <circle cx="33" cy="86" r="8"/><circle cx="53" cy="86" r="8"/><circle cx="73" cy="86" r="8"/>
+      </g>
+      <circle cx="53" cy="86" r="7" fill="#a9f0e4"/>
+    </g>
+    <g id="shatterMini">
+      <path d="M49 10h14v17c0 6 4 8 7 13l7 42q1 7-6 8H48q-7-1-6-8l7-42c3-5 7-7 7-13z" fill="url(#miniGlass)" stroke="#d2f7f1" stroke-opacity=".68"/>
+      <path d="m56 49-7 12 4 9-6 10m9-31 8 9-2 10 7 8m-15-27-10 2-7 8m17-10 7 13-3 12" fill="none" stroke="#effffc" stroke-width="1" opacity=".84"/>
+      <circle cx="56" cy="49" r="2" fill="#fff"/>
+      <path d="m88 39 8-5 3 10zM20 65l7-4 3 9z" fill="url(#miniGlass)" stroke="#c7eee9" stroke-opacity=".5"/>
+    </g>
+    <g id="pondMini">
+      <ellipse cx="56" cy="59" rx="45" ry="26" fill="#0b515b" fill-opacity=".48"/>
+      <g fill="none" stroke="#9de7dc" stroke-opacity=".28">
+        <ellipse cx="55" cy="60" rx="33" ry="17"/>
+        <ellipse cx="55" cy="60" rx="43" ry="23"/>
+      </g>
+      <path d="M31 50q15-15 36-5l12 8-13 10q-22 5-35-13Z" fill="#f4e8cf"/>
+      <path d="M39 47q9-9 18-3l-4 12q-12 2-14-9ZM61 46q11 0 15 8l-15 2Z" fill="#e79a5d"/>
+      <path d="m72 52 16-9-4 17Z" fill="#efd3a0" fill-opacity=".7"/>
+      <circle cx="36" cy="51" r="1.8" fill="#17333a"/>
+      <path d="M15 22q12-12 25 0-14 11-25 0Z" fill="#4b8b70"/>
+      <circle cx="91" cy="24" r="5" fill="#efc86f"/>
+    </g>
+    <g id="gardenMini">
+      <rect x="15" y="16" width="82" height="72" rx="15" fill="url(#sand)" stroke="#ffe5b1" stroke-opacity=".3"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M22 76q30-49 67-51M21 68q30-47 68-49M20 60q31-44 69-47M20 52q31-41 69-45" stroke="#735237" stroke-opacity=".4" stroke-width="3"/>
+        <path d="M22 75q30-49 67-51M21 67q30-47 68-49M20 59q31-44 69-47M20 51q31-41 69-45" stroke="#ffe4ae" stroke-opacity=".42" stroke-width="1"/>
+      </g>
+      <path d="M69 37q12-10 22 2 5 12-7 15-15 3-15-17Z" fill="#69786c"/>
+      <path d="M70 36q7-6 14-2" fill="none" stroke="#dbe1cc" stroke-opacity=".5" stroke-width="1.5"/>
+    </g>
+    <g id="slimeMini">
+      <ellipse cx="56" cy="84" rx="36" ry="7" fill="#020e16" opacity=".4"/>
+      <path d="M19 69C14 56 21 34 34 27 44 16 66 17 76 27 94 31 99 52 91 69 86 84 67 88 53 84 38 91 24 84 19 69Z" fill="url(#slime)" stroke="#8cf2df" stroke-opacity=".66" stroke-width="1.5"/>
+      <path d="M27 48q5-16 19-17" fill="none" stroke="#effff9" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+      <g fill="#c9fff4" fill-opacity=".2" stroke="#d7fff6" stroke-opacity=".24">
+        <circle cx="45" cy="58" r="6"/><circle cx="69" cy="66" r="4"/><circle cx="72" cy="45" r="3"/>
+      </g>
+      <circle cx="91" cy="25" r="5" fill="url(#slime)"/>
+    </g>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#halo)"/>
+  <rect width="1200" height="630" fill="url(#warm)"/>
+  <path d="M868-30h128L698 660H522z" fill="#c8f5e9" opacity=".022"/>
+  <path d="M1028-40h75L899 670H790z" fill="#c8f5e9" opacity=".018"/>
+  <ellipse cx="922" cy="337" rx="307" ry="269" fill="none" stroke="#a7dcd3" stroke-opacity=".045"/>
+  <ellipse cx="922" cy="337" rx="367" ry="323" fill="none" stroke="#a7dcd3" stroke-opacity=".025"/>
+  <rect width="1200" height="630" fill="url(#grain)"/>
+  <path d="M604 76v478" stroke="url(#edge)" stroke-opacity=".38"/>
+  <g transform="translate(68 65)">
+    <rect width="48" height="48" rx="14" fill="#d9fff6" fill-opacity=".07" stroke="#c8f4eb" stroke-opacity=".22"/>
+    <path d="M14 13h20" stroke="#b7cecf" stroke-width="2" stroke-linecap="round"/>
+    <g stroke="#88aaa9" stroke-width=".8">
+      <path d="M16 13v17M21 13v17M26 13v17M31 13v17"/>
+    </g>
+    <g fill="#e0edeb">
+      <circle cx="16" cy="32" r="3.3"/><circle cx="21" cy="32" r="3.3"/><circle cx="26" cy="32" r="3.3"/><circle cx="31" cy="32" r="3.3"/>
+    </g>
+    <circle cx="15" cy="31" r="1" fill="#fff"/>
+  </g>
+  <text x="132" y="97" fill="#dcebe7" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="4.1">NEWTON'S CALM</text>
+  <text x="68" y="239" fill="#f4f8f4" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="66" font-weight="600" letter-spacing="-2.4">Relaxing Games</text>
+  <text x="68" y="309" fill="#f4f8f4" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="49" font-weight="500" letter-spacing="-1.8">for a Quieter Moment</text>
+  <text x="70" y="365" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400">Seven gentle toys. A little room to exhale.</text>
+  <g transform="translate(70 413)">
+    <rect width="316" height="48" rx="24" fill="#bff3e8" fill-opacity=".055" stroke="#bce8df" stroke-opacity=".16"/>
+    <circle cx="27" cy="24" r="5" fill="#64dbc8"/>
+    <circle cx="27" cy="24" r="10" fill="none" stroke="#64dbc8" stroke-opacity=".16"/>
+    <text x="48" y="30" fill="#d6e8e3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing=".2">No scores. No rush. Just calm.</text>
+  </g>
+  <text x="70" y="531" fill="#769c99" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="13" font-weight="500" letter-spacing="2.4">SMALL MOMENTS, SOFTLY MADE</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(650 111)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#pendulumMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">PENDULUM</text>
+    </g>
+    <g transform="translate(782 111)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#bubblesMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">BUBBLES</text>
+    </g>
+    <g transform="translate(914 111)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#typewriterMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">TYPEWRITER</text>
+    </g>
+    <g transform="translate(1046 111)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#shatterMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">SHATTER</text>
+    </g>
+    <g transform="translate(716 302)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#pondMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">POND</text>
+    </g>
+    <g transform="translate(848 302)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#gardenMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">GARDEN</text>
+    </g>
+    <g transform="translate(980 302)">
+      <use href="#galleryCard"/>
+      <g transform="translate(0 2)"><use href="#slimeMini"/></g>
+      <text x="56" y="137" text-anchor="middle" fill="#a9c8c3" font-family="Avenir Next,Avenir,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.25">SLIME</text>
+    </g>
+  </g>
+  <g fill="#83d8c9">
+    <circle cx="1137" cy="83" r="2" opacity=".4"/>
+    <circle cx="626" cy="495" r="1.6" opacity=".28"/>
+    <circle cx="1120" cy="524" r="1.3" opacity=".25"/>
+  </g>
+  <rect x="18" y="18" width="1164" height="594" rx="34" fill="none" stroke="#d3efe8" stroke-opacity=".06"/>
+</svg>

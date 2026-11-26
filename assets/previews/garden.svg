@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Warm raked sand and mossy stones in a dark glass garden tray</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#17282a"/>
+      <stop offset=".5" stop-color="#0d1d22"/>
+      <stop offset="1" stop-color="#071319"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".4" cy=".25" r=".8">
+      <stop stop-color="#a98954" stop-opacity=".24"/>
+      <stop offset=".6" stop-color="#476059" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#071319" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sand" x2=".7" y2="1">
+      <stop stop-color="#dbc292"/>
+      <stop offset=".36" stop-color="#c8a875"/>
+      <stop offset=".74" stop-color="#ae8858"/>
+      <stop offset="1" stop-color="#8c6844"/>
+    </linearGradient>
+    <radialGradient id="sandLight" cx=".28" cy=".16" r=".86">
+      <stop stop-color="#fff0c8" stop-opacity=".48"/>
+      <stop offset=".55" stop-color="#e2c58f" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#5a3b22" stop-opacity=".24"/>
+    </radialGradient>
+    <linearGradient id="stone" x2=".8" y2="1">
+      <stop stop-color="#a7aaa0"/>
+      <stop offset=".38" stop-color="#717a70"/>
+      <stop offset="1" stop-color="#303d38"/>
+    </linearGradient>
+    <linearGradient id="stoneDark" x2=".8" y2="1">
+      <stop stop-color="#858c80"/>
+      <stop offset=".45" stop-color="#525f57"/>
+      <stop offset="1" stop-color="#26352f"/>
+    </linearGradient>
+    <radialGradient id="moss">
+      <stop stop-color="#779061" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#779061" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#00070b" flood-opacity=".58"/>
+    </filter>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <g id="groove" fill="none" stroke-linecap="round">
+      <path d="M108 339C193 217 305 137 493 106" stroke="#64472d" stroke-opacity=".26" stroke-width="7.4" transform="translate(1.4 1.8)"/>
+      <path d="M108 339C193 217 305 137 493 106" stroke="#85623d" stroke-opacity=".48" stroke-width="5.3"/>
+      <path d="M108 338C193 216 305 136 493 105" stroke="#ffe9b7" stroke-opacity=".4" stroke-width="1.5"/>
+    </g>
+    <g id="rock">
+      <path d="M-36 12C-45-12-23-32 2-34 29-37 45-18 40 8 37 29 13 35-11 31Z" fill="url(#stone)" stroke="#f2eed8" stroke-opacity=".24"/>
+      <path d="M-25-13Q-5-30 20-23" fill="none" stroke="#fffce9" stroke-width="2.4" stroke-linecap="round" opacity=".32"/>
+      <path d="M8-31q10 12 9 29" fill="none" stroke="#26382f" stroke-width="1.1" opacity=".3"/>
+    </g>
+    <pattern id="specks" width="19" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r=".55" fill="#fff3d2" opacity=".24"/>
+      <circle cx="13" cy="11" r=".65" fill="#6e4e2f" opacity=".2"/>
+      <circle cx="8" cy="15" r=".35" fill="#fff3d2" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#halo)"/>
+  <ellipse cx="320" cy="371" rx="256" ry="24" fill="#01080c" opacity=".5" filter="url(#blur)"/>
+  <g filter="url(#shadow)">
+    <rect x="54" y="34" width="532" height="332" rx="34" fill="#071319" stroke="#d6e4d7" stroke-opacity=".16"/>
+    <rect x="65" y="45" width="510" height="310" rx="26" fill="url(#sand)"/>
+    <rect x="65" y="45" width="510" height="310" rx="26" fill="url(#sandLight)"/>
+    <rect x="65" y="45" width="510" height="310" rx="26" fill="url(#specks)"/>
+    <path d="M79 49h407q25 0 27 25" fill="none" stroke="#fff7dd" stroke-width="1.6" stroke-linecap="round" opacity=".44"/>
+  </g>
+  <g transform="translate(0 10)">
+    <use href="#groove" transform="translate(0 -70)"/>
+    <use href="#groove" transform="translate(0 -55)"/>
+    <use href="#groove" transform="translate(0 -40)"/>
+    <use href="#groove" transform="translate(0 -25)"/>
+    <use href="#groove" transform="translate(0 -10)"/>
+    <use href="#groove" transform="translate(0 5)"/>
+    <use href="#groove" transform="translate(0 20)"/>
+  </g>
+  <g transform="translate(471 119)" filter="url(#shadow)">
+    <ellipse cx="-4" cy="35" rx="83" ry="25" fill="url(#moss)" transform="scale(1 .35)"/>
+    <use href="#rock" transform="translate(-30 18) scale(.76)"/>
+    <use href="#rock" transform="translate(35 25) scale(.58)" fill="url(#stoneDark)"/>
+    <use href="#rock" transform="translate(4 -7) scale(1.03)"/>
+  </g>
+  <g transform="translate(153 298) scale(.72)" filter="url(#shadow)" opacity=".88">
+    <ellipse cx="-2" cy="32" rx="78" ry="24" fill="url(#moss)" transform="scale(1 .35)"/>
+    <use href="#rock" transform="translate(-28 14) scale(.72)"/>
+    <use href="#rock" transform="translate(23 2) scale(.86)"/>
+  </g>
+  <g fill="#f7e5b9">
+    <circle cx="274" cy="82" r="1.2" opacity=".38"/>
+    <circle cx="516" cy="263" r="1" opacity=".34"/>
+    <circle cx="245" cy="318" r="1.4" opacity=".3"/>
+    <circle cx="381" cy="317" r=".9" opacity=".4"/>
+  </g>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#c5e3d9" stroke-opacity=".06"/>
+</svg>

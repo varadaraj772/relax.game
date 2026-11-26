@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">A glowing stream of colorful sand building a softly lit layered pile</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#183033"/>
+      <stop offset=".52" stop-color="#0c2026"/>
+      <stop offset="1" stop-color="#06141b"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".2" r=".78">
+      <stop stop-color="#876044" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#285758" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#06141b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorGlow" cx=".5" cy=".96" r=".62">
+      <stop stop-color="#d67749" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#07151b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pileBase" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ff8b5c"/>
+      <stop offset=".45" stop-color="#ef5e68"/>
+      <stop offset="1" stop-color="#a93f68"/>
+    </linearGradient>
+    <linearGradient id="goldLayer" x1="0" y1="0" x2="1" y2=".7">
+      <stop stop-color="#ffe08a"/>
+      <stop offset=".48" stop-color="#ffc45f"/>
+      <stop offset="1" stop-color="#ed8c4e"/>
+    </linearGradient>
+    <linearGradient id="coralLayer" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff9b72"/>
+      <stop offset=".5" stop-color="#ff6f6d"/>
+      <stop offset="1" stop-color="#df4e70"/>
+    </linearGradient>
+    <linearGradient id="roseLayer" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ed7691"/>
+      <stop offset=".55" stop-color="#c85575"/>
+      <stop offset="1" stop-color="#923d69"/>
+    </linearGradient>
+    <linearGradient id="pileLight" x1=".12" y1="0" x2=".85" y2=".8">
+      <stop stop-color="#fff4cf" stop-opacity=".42"/>
+      <stop offset=".35" stop-color="#ffd4aa" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#571d48" stop-opacity=".38"/>
+    </linearGradient>
+    <radialGradient id="sourceGlow">
+      <stop stop-color="#ffe6a3" stop-opacity=".72"/>
+      <stop offset=".22" stop-color="#ffc166" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ff8a54" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pileClip">
+      <path d="M91 400c19-44 48-70 91-91 34-17 57-18 84-46 20-21 24-49 48-63 25-15 52-5 70 11 24 22 26 44 52 61 30 20 60 42 76 80 12 28 21 39 38 48Z"/>
+    </clipPath>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020b12" flood-opacity=".62"/>
+    </filter>
+    <filter id="blur" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <pattern id="grains" width="13" height="12" patternUnits="userSpaceOnUse">
+      <rect x="1" y="2" width="3" height="2.4" rx=".8" fill="#fff4d2" opacity=".32"/>
+      <rect x="8" y="7" width="2.6" height="2.2" rx=".7" fill="#6f294d" opacity=".26"/>
+      <circle cx="5" cy="10" r=".8" fill="#ffe7b0" opacity=".34"/>
+      <circle cx="11" cy="1" r=".65" fill="#8f345e" opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#halo)"/>
+  <ellipse cx="337" cy="385" rx="263" ry="34" fill="#020b12" opacity=".55" filter="url(#blur)"/>
+  <rect width="640" height="400" fill="url(#floorGlow)"/>
+  <g filter="url(#shadow)">
+    <path d="M91 400c19-44 48-70 91-91 34-17 57-18 84-46 20-21 24-49 48-63 25-15 52-5 70 11 24 22 26 44 52 61 30 20 60 42 76 80 12 28 21 39 38 48Z" fill="url(#pileBase)"/>
+    <g clip-path="url(#pileClip)">
+      <path d="M72 349c78-19 128-4 186-20 62-17 117-10 173 7 61 19 112 13 161-2v81H72Z" fill="url(#roseLayer)"/>
+      <path d="M67 310c74-8 125 8 188-4 64-13 116-3 174 12 55 14 110 9 158-4v44c-64 17-121 20-183 4-65-17-120-17-183 1-58 17-108 12-154 5Z" fill="url(#coralLayer)"/>
+      <path d="M99 276c66-20 119-9 174-22 61-14 111-2 164 14 48 14 94 10 135-2v39c-61 18-119 23-181 6-67-18-121-19-182-2-54 15-100 11-139 1Z" fill="url(#goldLayer)"/>
+      <path d="M167 246c43-18 85-22 127-34 46-13 88-4 129 11 40 15 78 18 117 9v31c-58 14-108 12-162-3-58-16-105-16-157 0-31 9-57 9-82 4Z" fill="url(#coralLayer)" opacity=".92"/>
+      <path d="M241 218c35-17 66-27 99-36 37-10 71-2 101 12 27 13 54 18 81 16v25c-46 7-88 0-130-13-47-15-90-17-133-3-20 7-40 10-59 9Z" fill="url(#goldLayer)" opacity=".94"/>
+      <rect x="70" y="190" width="510" height="220" fill="url(#grains)"/>
+      <rect x="70" y="190" width="510" height="220" fill="url(#pileLight)"/>
+      <path d="M107 377c60-38 111-50 168-62 59-13 109-7 159 10 48 16 93 19 139 10" fill="none" stroke="#ffb17e" stroke-width="2" opacity=".2"/>
+    </g>
+    <path d="M104 375c47-49 91-70 140-89 32-13 52-26 72-48" fill="none" stroke="#ffe9bc" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+  </g>
+  <g fill="#ffd166">
+    <rect x="389" y="91" width="4" height="7" rx="1.4" transform="rotate(-8 389 91)"/>
+    <rect x="397" y="112" width="3.4" height="6" rx="1.2" transform="rotate(9 397 112)"/>
+    <rect x="386" y="135" width="4.2" height="7" rx="1.4" transform="rotate(-12 386 135)"/>
+    <rect x="401" y="154" width="3.2" height="6" rx="1.1"/>
+    <rect x="392" y="177" width="4" height="7" rx="1.3" transform="rotate(7 392 177)"/>
+    <rect x="405" y="198" width="3.5" height="6" rx="1.2" transform="rotate(-6 405 198)"/>
+    <rect x="394" y="222" width="3" height="5.5" rx="1"/>
+    <rect x="383" y="161" width="2.8" height="5" rx="1" fill="#ff7b68"/>
+    <rect x="410" y="129" width="2.7" height="5" rx="1" fill="#ff9366"/>
+    <rect x="378" y="204" width="2.8" height="5" rx="1" fill="#ffd98a"/>
+  </g>
+  <ellipse cx="396" cy="77" rx="49" ry="38" fill="url(#sourceGlow)" filter="url(#blur)" opacity=".72"/>
+  <circle cx="396" cy="77" r="11" fill="#14282b" stroke="#ffd88a" stroke-width="1.4"/>
+  <circle cx="396" cy="77" r="3" fill="#fff0bd"/>
+  <path d="M396 64v-7M396 97v-7M383 77h-7M416 77h-7" stroke="#ffd88a" stroke-width="1" stroke-linecap="round" opacity=".62"/>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#c5e3d9" stroke-opacity=".07"/>
+</svg>

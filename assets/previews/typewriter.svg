@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Ivory paper above dimensional round typewriter keys</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#1d2c35"/>
+      <stop offset=".5" stop-color="#10212b"/>
+      <stop offset="1" stop-color="#08151e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".24" r=".72">
+      <stop stop-color="#92744d" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#39565b" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#08151e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x2=".7" y2="1">
+      <stop stop-color="#fffdf4"/>
+      <stop offset=".6" stop-color="#eee9da"/>
+      <stop offset="1" stop-color="#cfc5af"/>
+    </linearGradient>
+    <linearGradient id="deck" x2="0" y2="1">
+      <stop stop-color="#d8eeeb" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#020c15" stop-opacity=".26"/>
+    </linearGradient>
+    <radialGradient id="key" cx=".5" cy=".12" r=".9">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".46" stop-color="#e7edf0"/>
+      <stop offset="1" stop-color="#aebcc4"/>
+    </radialGradient>
+    <linearGradient id="keySide" x2="0" y2="1">
+      <stop stop-color="#8799a4"/>
+      <stop offset="1" stop-color="#40525e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#00060d" flood-opacity=".58"/>
+    </filter>
+    <filter id="blur" x="-40%" y="-100%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <g id="key">
+      <circle cy="4" r="19" fill="url(#keySide)"/>
+      <circle r="19" fill="url(#key)" stroke="#f8ffff" stroke-opacity=".58"/>
+      <path d="M-11-7q11-8 22 0" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" opacity=".68"/>
+    </g>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="8" r=".5" fill="#e0f2ef" opacity=".07"/>
+      <circle cx="19" cy="20" r=".55" fill="#e0f2ef" opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#halo)"/>
+  <rect width="640" height="400" fill="url(#grain)"/>
+  <ellipse cx="320" cy="372" rx="255" ry="24" fill="#010911" opacity=".5" filter="url(#blur)"/>
+  <path d="M106 218h428l52 156H54z" fill="url(#deck)" stroke="#c7e3e3" stroke-opacity=".13"/>
+  <g filter="url(#shadow)" transform="rotate(-3 320 125)">
+    <rect x="211" y="42" width="218" height="162" rx="4" fill="url(#paper)"/>
+    <path d="M211 42h218v13H211z" fill="#fffdf6" opacity=".42"/>
+    <g stroke="#59605c" stroke-width="2.1" stroke-linecap="round" opacity=".52">
+      <path d="M234 82h75"/>
+      <path d="M234 101h145"/>
+      <path d="M234 120h116"/>
+      <path d="M234 139h157"/>
+      <path d="M234 158h91"/>
+    </g>
+    <path d="M234 73h82M234 92h145M234 111h116M234 130h157M234 149h91" stroke="#fff" stroke-width=".7" opacity=".34"/>
+    <rect x="199" y="35" width="242" height="15" rx="7.5" fill="#3b505b"/>
+    <rect x="204" y="36" width="232" height="5" rx="2.5" fill="#a7babd" opacity=".6"/>
+    <circle cx="215" cy="43" r="4" fill="#142a35"/>
+    <circle cx="425" cy="43" r="4" fill="#142a35"/>
+  </g>
+  <g filter="url(#shadow)" fill="#263944" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle">
+    <g transform="translate(148 237)"><use href="#key"/><text y="4">Q</text></g>
+    <g transform="translate(206 237)"><use href="#key"/><text y="4">W</text></g>
+    <g transform="translate(264 237)"><use href="#key"/><text y="4">E</text></g>
+    <g transform="translate(322 237)"><use href="#key"/><text y="4">R</text></g>
+    <g transform="translate(380 237)"><use href="#key"/><text y="4">T</text></g>
+    <g transform="translate(438 237)"><use href="#key"/><text y="4">Y</text></g>
+    <g transform="translate(496 237)"><use href="#key"/><text y="4">U</text></g>
+    <g transform="translate(177 291)"><use href="#key"/><text y="4">A</text></g>
+    <g transform="translate(235 291)"><use href="#key"/><text y="4">S</text></g>
+    <g transform="translate(293 291)"><use href="#key"/><text y="4">D</text></g>
+    <g transform="translate(351 291)"><use href="#key"/><text y="4">F</text></g>
+    <g transform="translate(409 291)"><use href="#key"/><text y="4">G</text></g>
+    <g transform="translate(467 291)"><use href="#key"/><text y="4">H</text></g>
+    <g transform="translate(206 345)"><use href="#key"/><text y="4">Z</text></g>
+    <g transform="translate(264 345)"><use href="#key"/><text y="4">X</text></g>
+    <g transform="translate(322 345)"><use href="#key"/><text y="4">C</text></g>
+    <g transform="translate(380 345)"><use href="#key"/><text y="4">V</text></g>
+    <g transform="translate(438 345)"><use href="#key"/><text y="4">B</text></g>
+  </g>
+  <g transform="translate(351 291) translate(0 4)">
+    <circle r="19" fill="#b5f0e6" stroke="#f0fffb" stroke-width="1.2"/>
+    <circle cx="-5" cy="-6" r="6" fill="#fff" opacity=".5"/>
+    <text y="4" text-anchor="middle" fill="#263944" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700">F</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="263" y="340" width="114" height="25" rx="12.5" fill="url(#keySide)"/>
+    <rect x="263" y="335" width="114" height="25" rx="12.5" fill="url(#key)" stroke="#f6ffff" stroke-opacity=".55"/>
+    <rect x="400" y="340" width="88" height="25" rx="12.5" fill="url(#keySide)"/>
+    <rect x="400" y="335" width="88" height="25" rx="12.5" fill="url(#key)" stroke="#f6ffff" stroke-opacity=".55"/>
+  </g>
+  <path d="M85 209h470" stroke="#79d8ca" stroke-width="1" opacity=".12"/>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#c5e3e5" stroke-opacity=".07"/>
+</svg>

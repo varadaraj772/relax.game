@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">A soft dimensional teal slime blob with glossy highlights</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#152d36"/>
+      <stop offset=".52" stop-color="#0b202b"/>
+      <stop offset="1" stop-color="#07151f"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".45" r=".57">
+      <stop stop-color="#2b8d88" stop-opacity=".36"/>
+      <stop offset=".58" stop-color="#15545a" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#07151f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="slime" cx=".32" cy=".22" r=".86">
+      <stop stop-color="#b8fff0"/>
+      <stop offset=".17" stop-color="#54e4ce"/>
+      <stop offset=".48" stop-color="#20b7aa"/>
+      <stop offset=".76" stop-color="#0d837f"/>
+      <stop offset="1" stop-color="#07545c"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".7" y2="1">
+      <stop stop-color="#c9fff4"/>
+      <stop offset=".45" stop-color="#69e8d7"/>
+      <stop offset="1" stop-color="#0c676d"/>
+    </linearGradient>
+    <radialGradient id="bubble">
+      <stop stop-color="#eafffa" stop-opacity=".58"/>
+      <stop offset=".4" stop-color="#9df6e7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#58c9c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor">
+      <stop stop-color="#010a12" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#010a12" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#00070f" flood-opacity=".58"/>
+    </filter>
+    <pattern id="grain" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="8" r=".5" fill="#d7f5ee" opacity=".07"/>
+      <circle cx="19" cy="20" r=".55" fill="#d7f5ee" opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#halo)"/>
+  <g fill="none" stroke="#73d9ce">
+    <ellipse cx="320" cy="216" rx="213" ry="139" stroke-opacity=".045"/>
+    <ellipse cx="320" cy="216" rx="251" ry="169" stroke-opacity=".025"/>
+  </g>
+  <ellipse cx="324" cy="330" rx="167" ry="30" fill="url(#floor)" filter="url(#blur)"/>
+  <rect width="640" height="400" fill="url(#grain)"/>
+  <path d="M210 289C181 278 172 242 183 207 193 171 222 148 265 139 296 120 344 122 380 141 421 144 454 173 460 211 475 240 463 278 438 300 419 321 379 326 342 318 301 333 254 326 229 312Z" fill="#43d9c5" opacity=".16" filter="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <path d="M210 289C181 278 172 242 183 207 193 171 222 148 265 139 296 120 344 122 380 141 421 144 454 173 460 211 475 240 463 278 438 300 419 321 379 326 342 318 301 333 254 326 229 312Z" fill="url(#slime)" stroke="url(#rim)" stroke-width="3.5"/>
+    <path d="M215 293C253 315 307 315 350 304 393 318 427 302 449 278 460 307 421 326 376 326 326 342 267 329 232 311Z" fill="#034c58" opacity=".28"/>
+    <path d="M199 223C199 181 228 153 269 146 287 133 312 130 337 134" fill="none" stroke="#edfff9" stroke-width="9" stroke-linecap="round" opacity=".46"/>
+    <path d="M205 196q4-21 20-31" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".62"/>
+    <path d="M396 154q35 10 47 37" fill="none" stroke="#a9ffed" stroke-width="2" stroke-linecap="round" opacity=".34"/>
+    <g fill="url(#bubble)" stroke="#bafff1" stroke-opacity=".2">
+      <circle cx="271" cy="230" r="13"/>
+      <circle cx="350" cy="257" r="9"/>
+      <circle cx="389" cy="213" r="7"/>
+      <circle cx="306" cy="178" r="6"/>
+      <circle cx="248" cy="268" r="5"/>
+      <circle cx="402" cy="272" r="4"/>
+    </g>
+    <g fill="#e6fff8" opacity=".64">
+      <circle cx="268" cy="226" r="2.1"/>
+      <circle cx="347" cy="254" r="1.6"/>
+      <circle cx="386" cy="210" r="1.2"/>
+    </g>
+    <path d="M268 302q42 15 84 1" fill="none" stroke="#7df5df" stroke-width="1.4" stroke-linecap="round" opacity=".32"/>
+  </g>
+  <g transform="translate(488 169) rotate(18)">
+    <path d="M0 11C-8 4-7-7 0-12 8-17 16-10 16-1 16 6 9 13 0 11Z" fill="url(#slime)" stroke="#7ff1de" stroke-opacity=".65"/>
+    <circle cx="-2" cy="-5" r="2.4" fill="#fff" opacity=".65"/>
+  </g>
+  <circle cx="170" cy="137" r="7" fill="url(#slime)" stroke="#83eedf" stroke-opacity=".4"/>
+  <circle cx="168" cy="134" r="1.8" fill="#fff" opacity=".55"/>
+  <g fill="#c4f7eb">
+    <circle cx="136" cy="232" r="1.4" opacity=".23"/>
+    <circle cx="493" cy="285" r="1.1" opacity=".28"/>
+    <circle cx="444" cy="106" r="1.5" opacity=".2"/>
+    <circle cx="226" cy="93" r="1" opacity=".18"/>
+  </g>
+  <rect x="16" y="16" width="608" height="368" rx="30" fill="none" stroke="#c5e3e5" stroke-opacity=".07"/>
+</svg>

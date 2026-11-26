@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Online Breathing Guide – Breathe with Newton's Calm</title>
+  <meta name="description" content="Follow a calming online breathing guide with an animated orb, gentle phase prompts, optional sound, and 4-4-6 or 4-7-8 breathing patterns." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Newton's Calm" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="canonical" href="breathe.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Newton's Calm" />
+  <meta property="og:title" content="Breathe – A Calming Online Breathing Guide" />
+  <meta property="og:description" content="Slow down with a luminous breathing orb and gentle guided phases." />
+  <meta property="og:url" content="breathe.html" />
+  <meta property="og:image" content="assets/social/breathe.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Breathe guided breathing toy" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Breathe – A Calming Online Breathing Guide" />
+  <meta name="twitter:description" content="Slow down with a luminous breathing orb and gentle guided phases." />
+  <meta name="twitter:image" content="assets/social/breathe.png" />
+  <meta name="twitter:image:alt" content="Breathe guided breathing toy" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Breathe","description":"A calming online breathing guide with animated phase prompts.","url":"breathe.html","gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","playMode":"Single","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"index.html"},{"@type":"ListItem","position":2,"name":"Breathe","item":"breathe.html"}]}</script>
+</head>
+<body class="toy-page">
+  <a class="skip-link" href="#breatheCanvas">Skip to the breathing guide</a>
+  <main id="main-content">
+    <h1 class="sr-only">Breathe – Online Breathing Guide</h1>
+    <div id="toy-breathe" class="toy-container">
+      <p id="breathe-instructions" class="sr-only">Press Space or Enter to start or pause. Use the arrow keys to switch breathing patterns and Home to reset.</p>
+      <canvas id="breatheCanvas" class="full-canvas" tabindex="0" aria-label="Guided breathing orb" aria-describedby="breathe-instructions" aria-keyshortcuts="Space Enter ArrowLeft ArrowRight Home">An animated breathing guide with inhale, hold, exhale, and rest phases.</canvas>
+    </div>
+    <div class="utility-controls" aria-label="Toy controls">
+      <button id="sound-toggle" class="utility-btn" type="button" aria-pressed="true" aria-label="Mute sound"><span class="control-icon" aria-hidden="true">♪</span><span class="control-label">Sound on</span></button>
+      <button id="motion-toggle" class="utility-btn" type="button" aria-pressed="false" aria-label="Pause animation" hidden><span class="control-icon" aria-hidden="true">Ⅱ</span><span class="control-label">Pause</span></button>
+    </div>
+    <details class="toy-about"><summary>How to play</summary><div class="toy-about-body"><h2 id="breathe-about-title">How to use the breathing guide</h2><p>Follow the expanding orb through a gentle breathing cycle. Choose a 4-4-6 or 4-7-8 pattern and move at your own pace.</p><ul><li>Space or Enter starts and pauses.</li><li>Left and Right arrows change the pattern.</li><li>Home resets the current cycle.</li><li>Sound and ambience are optional in Settings.</li></ul></div></details>
+  </main>
+  <nav id="nav-bar" aria-label="Relaxation toys">
+    <a href="index.html" class="nav-btn">Gallery</a><a href="pendulum.html" class="nav-btn">Pendulum</a><a href="bubbles.html" class="nav-btn">Bubbles</a><a href="typewriter.html" class="nav-btn">Typewriter</a><a href="shatter.html" class="nav-btn">Shatter</a><a href="water.html" class="nav-btn">Pond</a><a href="garden.html" class="nav-btn">Garden</a><a href="slime.html" class="nav-btn">Slime</a><a href="breathe.html" class="nav-btn active" aria-current="page">Breathe</a><a href="flow.html" class="nav-btn">Flow</a><a href="ripples.html" class="nav-btn">Ripples</a><a href="sandfall.html" class="nav-btn">Sandfall</a><a href="constellations.html" class="nav-btn">Constellations</a>
+  </nav>
+  <noscript><p class="noscript-message">JavaScript is needed for the animated breathing guide.</p></noscript>
+  <script src="js/core/audio.js"></script><script src="js/core/ui.js"></script><script src="js/core/engine.js"></script><script src="js/core/offline.js"></script><script src="js/toys/breathe.js"></script>
+  <script>const toy = new BreatheToy(); const engine = new GameEngine(toy); new CalmUI(engine); engine.start();</script>
+</body>
+</html>

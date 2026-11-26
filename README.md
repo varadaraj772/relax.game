@@ -1,0 +1,107 @@
+# Newton's Calm
+
+Twelve small, quiet toys for a pause: a Newton's cradle, bubble wrap, typewriter,
+shattering glass, a koi pond, a zen garden, stretchy slime, guided breathing,
+flowing particles, minimal ripples, falling sand, and constellations. The site
+is static and works offline after the first visit. Games make no third-party
+gameplay requests; the homepage includes an optional Buy Me a Coffee support button.
+
+## Run locally
+
+Requires Node.js 20 or newer.
+
+```sh
+npm install
+npm run serve
+```
+
+Open <http://127.0.0.1:4173>. `index.html` is the game gallery; the pendulum lives at `pendulum.html`. There is no build step.
+
+## Controls
+
+| Toy | Pointer and keyboard controls |
+| --- | --- |
+| Pendulum | Select **Breathe** or focus it and press Enter. Drag either end sphere outward to throw it; with the canvas focused, Space selects an end, Left/Right launches that side, and Home resets. |
+| Bubbles | Click, tap, or focus a bubble and press Enter/Space. **Get Fresh Sheet** restores the grid. |
+| Typewriter | Use a physical keyboard or the on-screen letter, punctuation, Space, Enter, and Backspace keys. **Clear page** starts a fresh sheet. Navigation and utility controls keep their normal keyboard behavior. |
+| Shatter | Click/tap the glass, or focus the canvas and press Enter/Space, to crack and eventually shatter it. Activate again for the next object. |
+| Pond | Click/tap or drag to make ripples. With the canvas focused, arrow keys move the ripple point and Space/Enter drops a ripple. |
+| Garden | Drag to rake. With the canvas focused, arrow keys rake, Space toggles raking, and **Smooth Sand** clears the garden. |
+| Slime | Drag to pull. With the canvas focused, hold arrow keys to stretch and press Space/Enter to squish. |
+| Breathe | Space/Enter starts or pauses; Left/Right changes the 4-4-6 or 4-7-8 pattern; Home resets. |
+| Flow | Move to guide particles; click/tap or Space emits a pulse; arrow keys move the attractor. |
+| Ripples | Tap/drag to drop ripples; arrow keys move the drop point; Space/Enter drops; Home clears. |
+| Sandfall | Drag to pour; arrows move the source; Space toggles pouring; C clears; 1–5 choose palettes. |
+| Constellations | Click/drag to connect stars; arrows move the cursor; Space places; Backspace removes; Home/C clears. |
+
+## Experience features
+
+- **Focus Mode:** hide navigation and instructions; controls auto-hide and return on activity. Press `F` to toggle and `Escape` to exit.
+- **Offline PWA:** install the site or revisit it without a connection after the first successful load.
+- **Local saves:** Typewriter drafts and Garden snapshots are stored only on your device and appear as resume links in the gallery.
+- **Audio mixer:** separate effects and ambience volumes, five procedural soundscapes, mute, and optional haptics.
+- **Sharing:** use the native share sheet or copy a direct game link.
+- **How to play:** every game includes an accessible, crawlable instructions panel.
+
+Sound and motion buttons are shared where applicable. Sound is optional and
+starts muted when that preference was saved. Animated toys respect
+`prefers-reduced-motion` by starting paused; the motion button can resume them.
+
+## Accessibility
+
+Every toy supports keyboard use, visible focus, labeled controls, and a marked
+current page in the navigation. Canvas interactions have keyboard equivalents,
+the typewriter supports on-screen keys and IME composition, and layouts fit
+desktop, mobile, and short landscape screens.
+
+## Checks and tests
+
+```sh
+npm run check        # JavaScript, local references, metadata, and JSON-LD
+npm run social       # Regenerate all local social sharing cards
+npm test             # Fast unit tests with Node's built-in test runner
+npm run test:browser # End-to-end tests; starts the local server
+```
+
+Browser tests use the installed Google Chrome (`channel: 'chrome'`) and cover
+the gallery plus all twelve game pages at desktop and mobile sizes, plus
+short-landscape typewriter, keyboard/pointer behavior, reduced motion, local
+saves, settings, sharing, and offline support.
+
+## Before public launch
+
+The source uses relative canonical and social URLs so it works locally and in
+subfolders. Once the production domain is known, generate absolute SEO URLs,
+`sitemap.xml`, and the robots sitemap directive:
+
+```sh
+SITE_URL=https://your-real-domain.com npm run seo
+npm run check
+```
+
+Do not deploy the generated files with `localhost`, `example.com`, or a
+placeholder domain. Re-run the command whenever the production URL changes.
+
+The gallery includes semantic game cards, unique metadata, OpenGraph/Twitter
+cards, WebSite/WebPage/ItemList/FAQ structured data, a web manifest, and local
+preview artwork. Game pages include VideoGame and Breadcrumb structured data.
+
+## Static deployment
+
+Upload the HTML files, `css/`, `js/`, `assets/`, `favicon.svg`, `sw.js`,
+`manifest.webmanifest`, `robots.txt`, and the generated `sitemap.xml` to any
+static host, preserving the folder structure. Service workers require HTTPS
+(or localhost). No API keys, backend, external fonts, analytics, or other
+runtime network dependencies are required. The homepage’s optional support
+button and its font are the only external requests and are unavailable offline.
+Bump `CACHE_NAME` in `sw.js` when
+shipping a new offline app-shell version.
+
+Recommended post-launch checks:
+- Submit `https://your-real-domain.com/sitemap.xml` in Google Search Console.
+- Verify the live canonical, OpenGraph image, and robots directives.
+- Test the gallery and games on a real iPhone and Safari.
+- Keep `pendulum.html` as the pendulum URL and configure the old root-to-gallery
+  change according to whether the previous homepage was ever publicly indexed.
+
+Sound uses the browser's Web Audio API; the mute preference is stored locally.
