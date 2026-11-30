@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Zen Pond Ripples: A Calming Water Toy | Newton's Calm</title>
+    <meta
+      name="description"
+      content="Create gentle ripples around swimming koi in a peaceful zen pond. Tap, drag, or use your keyboard for a quiet moment of calm whenever you need a break."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+    <meta name="author" content="Newton's Calm" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="water.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Newton's Calm" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Zen Pond Ripples: A Calming Water Toy | Newton's Calm"
+    />
+    <meta
+      property="og:description"
+      content="Create gentle ripples around swimming koi in a peaceful zen pond. Tap, drag, or use your keyboard for a quiet moment of calm whenever you need a break."
+    />
+    <meta property="og:url" content="water.html" />
+    <meta property="og:image" content="../assets/social/pond.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Newton's Calm relaxing games gallery" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Zen Pond Ripples: A Calming Water Toy | Newton's Calm"
+    />
+    <meta
+      name="twitter:description"
+      content="Create gentle ripples around swimming koi in a peaceful zen pond. Tap, drag, or use your keyboard for a quiet moment of calm whenever you need a break."
+    />
+    <meta name="twitter:image" content="../assets/social/pond.png" />
+    <meta name="twitter:image:alt" content="Newton's Calm relaxing games gallery" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/controls.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../styles/toys/pond.css" />
+    <link rel="stylesheet" href="../styles/toys/responsive.css" />
+    <link rel="stylesheet" href="../styles/accessibility.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Zen Pond",
+        "description": "Create gentle ripples around swimming koi in a peaceful zen pond. Tap, drag, or use your keyboard for a quiet moment of calm whenever you need a break.",
+        "url": "water.html",
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "playMode": "Single",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "../index.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Zen Pond",
+            "item": "water.html"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="toy-page">
+    <a class="skip-link" href="#waterCanvas">Skip to the pond</a>
+    <main id="main-content">
+      <h1 class="sr-only">Zen Pond</h1>
+      <div id="toy-water" class="toy-container">
+        <p id="water-instructions" class="sr-only">
+          Tap or drag across the pond with a pointer to create gentle ripples.
+          With the canvas focused, use the arrow keys to move and Space or Enter
+          to drop a ripple.
+        </p>
+        <canvas
+          id="waterCanvas"
+          class="full-canvas"
+          tabindex="0"
+          aria-label="Zen pond water canvas"
+          aria-describedby="water-instructions"
+          aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter Space"
+        >
+          A peaceful pond with koi fish. Tap or drag to make ripples.
+        </canvas>
+        <p id="water-hint" class="scene-hint" aria-hidden="true">Touch the water</p>
+      </div>
+
+      <div class="utility-controls" aria-label="Toy controls">
+        <button
+          id="sound-toggle"
+          class="utility-btn"
+          type="button"
+          aria-pressed="true"
+          aria-label="Mute sound"
+          title="Mute sound"
+        >
+          <span class="control-icon" aria-hidden="true">♪</span>
+          <span class="control-label">Sound on</span>
+        </button>
+        <button
+          id="motion-toggle"
+          class="utility-btn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Pause animation"
+          title="Pause animation"
+          hidden
+        >
+          <span class="control-icon" aria-hidden="true">Ⅱ</span>
+          <span class="control-label">Pause</span>
+        </button>
+      </div>
+      <details class="toy-about">
+        <summary>How to play</summary>
+        <div class="toy-about-body">
+          <h2 id="pond-about-title">How to enjoy Zen Pond</h2>
+          <p>Touch the water and follow the ripples as patterned koi drift beneath lily pads. Stay for a few breaths and let the pond move at its own pace.</p>
+          <ul><li>Tap or drag to create layered ripples.</li><li>Nearby koi gently swim away from disturbances.</li><li>Arrow keys move the keyboard ripple point.</li><li>Space or Enter drops a ripple.</li></ul>
+        </div>
+      </details>
+    </main>
+
+    <nav id="nav-bar" aria-label="Relaxation toys">
+      <a href="../index.html" class="nav-btn">Gallery</a>
+      <a href="pendulum.html" class="nav-btn">Pendulum</a>
+      <a href="bubbles.html" class="nav-btn">Bubbles</a>
+      <a href="typewriter.html" class="nav-btn">Typewriter</a>
+      <a href="shatter.html" class="nav-btn">Shatter</a>
+      <a href="water.html" class="nav-btn active" aria-current="page">Pond</a>
+      <a href="garden.html" class="nav-btn">Garden</a>
+      <a href="slime.html" class="nav-btn">Slime</a>
+      <a href="breathe.html" class="nav-btn">Breathe</a>
+      <a href="flow.html" class="nav-btn">Flow</a>
+      <a href="ripples.html" class="nav-btn">Ripples</a>
+      <a href="sandfall.html" class="nav-btn">Sandfall</a>
+      <a href="constellations.html" class="nav-btn">Constellations</a>
+    </nav>
+
+    <noscript>
+      <p class="noscript-message">
+        JavaScript is needed to play this relaxation toy.
+      </p>
+    </noscript>
+
+    <script src="../scripts/core/audio.js"></script>
+    <script src="../scripts/core/ui.js"></script>
+    <script src="../scripts/core/engine.js"></script>
+    <script src="../scripts/core/offline.js"></script>
+    <script src="../scripts/games/water.js"></script>
+    <script>
+      const toy = new WaterToy();
+      const engine = new GameEngine(toy);
+      new CalmUI(engine);
+      engine.start();
+    </script>
+  </body>
+</html>

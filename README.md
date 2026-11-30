@@ -6,6 +6,36 @@ flowing particles, minimal ripples, falling sand, and constellations. The site
 is static and works offline after the first visit. Games make no third-party
 gameplay requests; the homepage includes an optional Buy Me a Coffee support button.
 
+## Project structure
+
+```text
+public/                 # Deploy this directory as the site root
+  index.html            # Gallery
+  games/                # Canonical game pages
+  styles/               # Shared, gallery, accessibility, and toy styles
+  scripts/
+    core/               # Audio, engine, UI, and offline registration
+    games/              # One script per toy
+    pages/              # Gallery behavior
+  assets/
+    icons/              # PWA icons
+    previews/           # Gallery artwork
+    social/             # Social sharing cards
+  sw.js                 # Offline app shell
+  manifest.webmanifest
+  favicon.svg
+  robots.txt
+  *.html                # Compatibility redirects for legacy game URLs
+
+tools/                  # Local server, checks, and asset/SEO generators
+tests/
+  unit/                 # Node test runner
+  e2e/                  # Playwright browser tests
+  helpers/              # Shared unit-test utilities
+```
+
+There is no build step. `npm run serve` serves `public/` directly.
+
 ## Run locally
 
 Requires Node.js 20 or newer.
@@ -15,7 +45,9 @@ npm install
 npm run serve
 ```
 
-Open <http://127.0.0.1:4173>. `index.html` is the game gallery; the pendulum lives at `pendulum.html`. There is no build step.
+Open <http://127.0.0.1:4173>. `index.html` is the game gallery. Canonical game
+URLs use `/games/<name>.html`; legacy URLs such as `/pendulum.html` redirect to
+the new location while preserving query strings and fragments.
 
 ## Controls
 
@@ -64,15 +96,15 @@ npm run test:browser # End-to-end tests; starts the local server
 ```
 
 Browser tests use the installed Google Chrome (`channel: 'chrome'`) and cover
-the gallery plus all twelve game pages at desktop and mobile sizes, plus
-short-landscape typewriter, keyboard/pointer behavior, reduced motion, local
-saves, settings, sharing, and offline support.
+the gallery plus all twelve game pages at desktop and mobile sizes, legacy URL
+redirects, short-landscape typewriter, keyboard/pointer behavior, reduced
+motion, local saves, settings, sharing, and offline support.
 
 ## Before public launch
 
 The source uses relative canonical and social URLs so it works locally and in
 subfolders. Once the production domain is known, generate absolute SEO URLs,
-`sitemap.xml`, and the robots sitemap directive:
+`sitemap.xml`, and the robots sitemap directive inside `public/`:
 
 ```sh
 SITE_URL=https://your-real-domain.com npm run seo
@@ -88,20 +120,20 @@ preview artwork. Game pages include VideoGame and Breadcrumb structured data.
 
 ## Static deployment
 
-Upload the HTML files, `css/`, `js/`, `assets/`, `favicon.svg`, `sw.js`,
-`manifest.webmanifest`, `robots.txt`, and the generated `sitemap.xml` to any
-static host, preserving the folder structure. Service workers require HTTPS
-(or localhost). No API keys, backend, external fonts, analytics, or other
-runtime network dependencies are required. The homepage’s optional support
-button and its font are the only external requests and are unavailable offline.
-Bump `CACHE_NAME` in `sw.js` when
-shipping a new offline app-shell version.
+Upload the **contents of `public/`** to any static host, preserving the folder
+structure. The old root-level game URLs continue to work through the included
+redirect pages. Service workers require HTTPS (or localhost). No API keys,
+backend, external fonts, analytics, or other runtime network dependencies are
+required. The homepage's optional support button and its font are the only
+external requests and are unavailable offline.
+
+Bump `CACHE_NAME` in `public/sw.js` when shipping a new offline app-shell version.
 
 Recommended post-launch checks:
+
 - Submit `https://your-real-domain.com/sitemap.xml` in Google Search Console.
 - Verify the live canonical, OpenGraph image, and robots directives.
 - Test the gallery and games on a real iPhone and Safari.
-- Keep `pendulum.html` as the pendulum URL and configure the old root-to-gallery
-  change according to whether the previous homepage was ever publicly indexed.
+- Verify a legacy game URL redirects to its canonical `/games/` URL.
 
 Sound uses the browser's Web Audio API; the mute preference is stored locally.

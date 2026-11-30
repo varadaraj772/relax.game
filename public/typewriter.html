@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redirecting to Typewriter | Newton's Calm</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="games/typewriter.html" />
+    <meta http-equiv="refresh" content="0; url=games/typewriter.html" />
+  </head>
+  <body>
+    <p>Redirecting to <a href="games/typewriter.html">Typewriter</a>.</p>
+    <script>
+      const target = new URL('games/typewriter.html', window.location.href);
+      target.search = window.location.search;
+      target.hash = window.location.hash;
+      window.location.replace(target.href);
+    </script>
+  </body>
+</html>

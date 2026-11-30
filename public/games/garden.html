@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Zen Garden: Rake Peaceful Sand Online | Newton's Calm</title>
+    <meta
+      name="description"
+      content="Rake peaceful patterns into smooth sand with a pointer or keyboard. Clear the garden and begin again in this simple, calming online zen garden."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+    <meta name="author" content="Newton's Calm" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="garden.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Newton's Calm" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Zen Garden: Rake Peaceful Sand Online | Newton's Calm"
+    />
+    <meta
+      property="og:description"
+      content="Rake peaceful patterns into smooth sand with a pointer or keyboard. Clear the garden and begin again in this simple, calming online zen garden."
+    />
+    <meta property="og:url" content="garden.html" />
+    <meta property="og:image" content="../assets/social/garden.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Newton's Calm relaxing games gallery" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Zen Garden: Rake Peaceful Sand Online | Newton's Calm"
+    />
+    <meta
+      name="twitter:description"
+      content="Rake peaceful patterns into smooth sand with a pointer or keyboard. Clear the garden and begin again in this simple, calming online zen garden."
+    />
+    <meta name="twitter:image" content="../assets/social/garden.png" />
+    <meta name="twitter:image:alt" content="Newton's Calm relaxing games gallery" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/controls.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../styles/toys/garden.css" />
+    <link rel="stylesheet" href="../styles/toys/responsive.css" />
+    <link rel="stylesheet" href="../styles/accessibility.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Zen Garden",
+        "description": "Rake peaceful patterns into smooth sand with a pointer or keyboard. Clear the garden and begin again in this simple, calming online zen garden.",
+        "url": "garden.html",
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "playMode": "Single",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "../index.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Zen Garden",
+            "item": "garden.html"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="toy-page">
+    <a class="skip-link" href="#gardenCanvas">Skip to the zen garden</a>
+    <main id="main-content">
+      <h1 class="sr-only">Zen Garden</h1>
+      <div id="toy-garden" class="toy-container">
+        <p id="garden-instructions" class="sr-only">
+          Drag across the sand with a pointer to rake patterns. With the canvas
+          focused, use the arrow keys to rake and Space to toggle raking. Use
+          Smooth Sand to clear the garden.
+        </p>
+        <canvas
+          id="gardenCanvas"
+          class="full-canvas"
+          tabindex="0"
+          aria-label="Zen garden sand canvas"
+          aria-describedby="garden-instructions"
+          aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter Space"
+        >
+          A patch of smooth sand that can be raked into peaceful patterns.
+        </canvas>
+        <p id="garden-hint" class="scene-hint" aria-hidden="true">Drag to rake the sand</p>
+      </div>
+
+      <div class="utility-controls" aria-label="Toy controls">
+        <button
+          id="sound-toggle"
+          class="utility-btn"
+          type="button"
+          aria-pressed="true"
+          aria-label="Mute sound"
+          title="Mute sound"
+        >
+          <span class="control-icon" aria-hidden="true">♪</span>
+          <span class="control-label">Sound on</span>
+        </button>
+        <button id="reset-garden-btn" class="utility-btn" type="button">
+          Smooth Sand
+        </button>
+      </div>
+      <details class="toy-about">
+        <summary>How to play</summary>
+        <div class="toy-about-body">
+          <h2 id="garden-about-title">How to use the Zen Garden</h2>
+          <p>Draw a seven-tine rake through warm, grainy sand. Your garden is saved on this device, and Smooth Sand clears the slate.</p>
+          <ul><li>Drag across the sand to rake patterns.</li><li>Arrow keys rake from the center.</li><li>Space toggles keyboard raking.</li><li>Smooth Sand clears the garden and its saved snapshot.</li></ul>
+        </div>
+      </details>
+    </main>
+
+    <nav id="nav-bar" aria-label="Relaxation toys">
+      <a href="../index.html" class="nav-btn">Gallery</a>
+      <a href="pendulum.html" class="nav-btn">Pendulum</a>
+      <a href="bubbles.html" class="nav-btn">Bubbles</a>
+      <a href="typewriter.html" class="nav-btn">Typewriter</a>
+      <a href="shatter.html" class="nav-btn">Shatter</a>
+      <a href="water.html" class="nav-btn">Pond</a>
+      <a href="garden.html" class="nav-btn active" aria-current="page"
+        >Garden</a
+      >
+      <a href="slime.html" class="nav-btn">Slime</a>
+      <a href="breathe.html" class="nav-btn">Breathe</a>
+      <a href="flow.html" class="nav-btn">Flow</a>
+      <a href="ripples.html" class="nav-btn">Ripples</a>
+      <a href="sandfall.html" class="nav-btn">Sandfall</a>
+      <a href="constellations.html" class="nav-btn">Constellations</a>
+    </nav>
+
+    <noscript>
+      <p class="noscript-message">
+        JavaScript is needed to play this relaxation toy.
+      </p>
+    </noscript>
+
+    <script src="../scripts/core/audio.js"></script>
+    <script src="../scripts/core/ui.js"></script>
+    <script src="../scripts/core/engine.js"></script>
+    <script src="../scripts/core/offline.js"></script>
+    <script src="../scripts/games/garden.js"></script>
+    <script>
+      const toy = new GardenToy();
+      const engine = new GameEngine(toy);
+      new CalmUI(engine);
+      engine.start();
+    </script>
+  </body>
+</html>

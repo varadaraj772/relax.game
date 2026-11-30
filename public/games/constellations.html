@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Constellations – Create a Relaxing Night Sky Online</title>
+  <meta name="description" content="Connect drifting stars to create your own constellations. A peaceful online night-sky toy for touch, mouse, or keyboard with gentle light and sound." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Newton's Calm" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="canonical" href="constellations.html" />
+  <meta property="og:type" content="website" /><meta property="og:site_name" content="Newton's Calm" />
+  <meta property="og:title" content="Constellations – Create a Night Sky" /><meta property="og:description" content="Connect quiet stars into a constellation of your own." />
+  <meta property="og:url" content="constellations.html" /><meta property="og:image" content="../assets/social/constellations.png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:type" content="image/png" /><meta property="og:image:alt" content="Constellations night-sky toy" />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Constellations – Create a Night Sky" /><meta name="twitter:description" content="Connect quiet stars into a constellation of your own." /><meta name="twitter:image" content="../assets/social/constellations.png" /><meta name="twitter:image:alt" content="Constellations night-sky toy" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/controls.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../styles/toys/responsive.css" />
+    <link rel="stylesheet" href="../styles/accessibility.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Constellations","description":"A relaxing creative toy for connecting drifting stars.","url":"constellations.html","gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","playMode":"Single","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"../index.html"},{"@type":"ListItem","position":2,"name":"Constellations","item":"constellations.html"}]}</script>
+</head>
+<body class="toy-page">
+  <a class="skip-link" href="#constellationsCanvas">Skip to Constellations</a>
+  <main id="main-content">
+    <h1 class="sr-only">Constellations – Create a Relaxing Night Sky</h1>
+    <div id="toy-constellations" class="toy-container">
+      <p id="constellations-instructions" class="sr-only">Click or drag to place connected stars. With the canvas focused, arrow keys move the cursor, Space places a star, Backspace removes the last, and Home or C clears.</p>
+      <canvas id="constellationsCanvas" class="full-canvas" tabindex="0" aria-label="Interactive night sky for drawing constellations" aria-describedby="constellations-instructions" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Space Enter Backspace Home C">A quiet night sky where placed stars connect into constellations.</canvas>
+      <p class="scene-hint" aria-hidden="true">Tap to place a star</p>
+    </div>
+    <div class="utility-controls" aria-label="Toy controls">
+      <button id="sound-toggle" class="utility-btn" type="button" aria-pressed="true" aria-label="Mute sound"><span class="control-icon" aria-hidden="true">♪</span><span class="control-label">Sound on</span></button>
+      <button id="motion-toggle" class="utility-btn" type="button" aria-pressed="false" aria-label="Pause animation" hidden><span class="control-icon" aria-hidden="true">Ⅱ</span><span class="control-label">Pause</span></button>
+    </div>
+    <details class="toy-about"><summary>How to play</summary><div class="toy-about-body"><h2 id="constellations-about-title">How to create Constellations</h2><p>Place stars and connect them into a quiet pattern of your own. The sky keeps drifting while your lines gently pulse.</p><ul><li>Click or tap to place stars.</li><li>Drag to draw a connected star trail.</li><li>Arrow keys move the cursor; Space places a star.</li><li>Backspace removes the last star; Home or C clears.</li></ul></div></details>
+  </main>
+  <nav id="nav-bar" aria-label="Relaxation toys">
+    <a href="../index.html" class="nav-btn">Gallery</a><a href="pendulum.html" class="nav-btn">Pendulum</a><a href="bubbles.html" class="nav-btn">Bubbles</a><a href="typewriter.html" class="nav-btn">Typewriter</a><a href="shatter.html" class="nav-btn">Shatter</a><a href="water.html" class="nav-btn">Pond</a><a href="garden.html" class="nav-btn">Garden</a><a href="slime.html" class="nav-btn">Slime</a><a href="breathe.html" class="nav-btn">Breathe</a><a href="flow.html" class="nav-btn">Flow</a><a href="ripples.html" class="nav-btn">Ripples</a><a href="sandfall.html" class="nav-btn">Sandfall</a><a href="constellations.html" class="nav-btn active" aria-current="page">Constellations</a>
+  </nav>
+  <noscript><p class="noscript-message">JavaScript is needed to draw constellations.</p></noscript>
+  <script src="../scripts/core/audio.js"></script><script src="../scripts/core/ui.js"></script><script src="../scripts/core/engine.js"></script><script src="../scripts/core/offline.js"></script><script src="../scripts/games/constellations.js"></script>
+  <script>const toy = new ConstellationsToy(); const engine = new GameEngine(toy); new CalmUI(engine); engine.start();</script>
+</body>
+</html>

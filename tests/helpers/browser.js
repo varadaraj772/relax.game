@@ -54,9 +54,9 @@ function withGlobals(values, callback) {
 }
 
 function loadAppModule(relativePath) {
-  const { BaseToy } = require('../../js/core/engine');
+  const { BaseToy } = require('../../public/scripts/core/engine');
   global.BaseToy = BaseToy;
-  const filename = require.resolve(`../../js/${relativePath}`);
+  const filename = require.resolve(`../../public/scripts/${relativePath}`);
   delete require.cache[filename];
   return require(filename);
 }
