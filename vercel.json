@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/pendulum.html", "destination": "/games/pendulum.html", "permanent": true },
+    { "source": "/bubbles.html", "destination": "/games/bubbles.html", "permanent": true },
+    { "source": "/typewriter.html", "destination": "/games/typewriter.html", "permanent": true },
+    { "source": "/shatter.html", "destination": "/games/shatter.html", "permanent": true },
+    { "source": "/water.html", "destination": "/games/water.html", "permanent": true },
+    { "source": "/garden.html", "destination": "/games/garden.html", "permanent": true },
+    { "source": "/slime.html", "destination": "/games/slime.html", "permanent": true },
+    { "source": "/breathe.html", "destination": "/games/breathe.html", "permanent": true },
+    { "source": "/flow.html", "destination": "/games/flow.html", "permanent": true },
+    { "source": "/ripples.html", "destination": "/games/ripples.html", "permanent": true },
+    { "source": "/sandfall.html", "destination": "/games/sandfall.html", "permanent": true },
+    { "source": "/constellations.html", "destination": "/games/constellations.html", "permanent": true }
+  ]
+}

@@ -9,9 +9,11 @@ test('gallery exposes twelve semantic game cards and valid structured data', asy
   await expect(page.locator('.game-card')).toHaveCount(12);
   await expect(page.locator('.game-card h3')).toHaveCount(12);
   await expect(page.locator('.game-card-link')).toHaveCount(12);
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'index.html');
+  const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+  const socialImage = await page.locator('meta[property="og:image"]').getAttribute('content');
+  expect(new URL(canonical, page.url()).pathname).toBe('/index.html');
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /free relaxing games online/i);
-  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'assets/social/gallery.png');
+  expect(new URL(socialImage, page.url()).pathname).toBe('/assets/social/gallery.png');
   await expect(page.locator('script[src*="cdnjs.buymeacoffee.com"]')).toHaveAttribute('data-slug', 'varadaraj2f');
 
   const schema = await page.evaluate(() => {

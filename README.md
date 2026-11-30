@@ -32,6 +32,8 @@ tests/
   unit/                 # Node test runner
   e2e/                  # Playwright browser tests
   helpers/              # Shared unit-test utilities
+
+vercel.json             # Vercel output directory, redirects, and SW caching
 ```
 
 There is no build step. `npm run serve` serves `public/` directly.
@@ -102,17 +104,17 @@ motion, local saves, settings, sharing, and offline support.
 
 ## Before public launch
 
-The source uses relative canonical and social URLs so it works locally and in
-subfolders. Once the production domain is known, generate absolute SEO URLs,
-`sitemap.xml`, and the robots sitemap directive inside `public/`:
+Production metadata is configured for `https://relax.varada.me`. To regenerate
+absolute canonical/social URLs, `sitemap.xml`, and the robots sitemap directive
+inside `public/` after changing the domain:
 
 ```sh
-SITE_URL=https://your-real-domain.com npm run seo
+SITE_URL=https://relax.varada.me npm run seo
 npm run check
 ```
 
-Do not deploy the generated files with `localhost`, `example.com`, or a
-placeholder domain. Re-run the command whenever the production URL changes.
+Do not deploy generated metadata with `localhost`, `example.com`, or a
+placeholder domain.
 
 The gallery includes semantic game cards, unique metadata, OpenGraph/Twitter
 cards, WebSite/WebPage/ItemList/FAQ structured data, a web manifest, and local
@@ -120,18 +122,25 @@ preview artwork. Game pages include VideoGame and Breadcrumb structured data.
 
 ## Static deployment
 
-Upload the **contents of `public/`** to any static host, preserving the folder
-structure. The old root-level game URLs continue to work through the included
-redirect pages. Service workers require HTTPS (or localhost). No API keys,
-backend, external fonts, analytics, or other runtime network dependencies are
-required. The homepage's optional support button and its font are the only
-external requests and are unavailable offline.
+### Vercel
+
+Import the repository into Vercel. `vercel.json` sets `public/` as the output
+directory and adds permanent redirects from every legacy root-level game URL to
+its canonical `/games/` URL. Add `relax.varada.me` as the production domain in
+the Vercel project settings.
+
+For another static host, upload the **contents of `public/`**, preserving the
+folder structure. The included redirect pages keep old game URLs working even
+when host-level redirects are unavailable. Service workers require HTTPS (or
+localhost). No API keys, backend, external fonts, analytics, or other runtime
+network dependencies are required. The homepage's optional support button and
+its font are the only external requests and are unavailable offline.
 
 Bump `CACHE_NAME` in `public/sw.js` when shipping a new offline app-shell version.
 
 Recommended post-launch checks:
 
-- Submit `https://your-real-domain.com/sitemap.xml` in Google Search Console.
+- Submit `https://relax.varada.me/sitemap.xml` in Google Search Console.
 - Verify the live canonical, OpenGraph image, and robots directives.
 - Test the gallery and games on a real iPhone and Safari.
 - Verify a legacy game URL redirects to its canonical `/games/` URL.
